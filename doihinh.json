@@ -1,11 +1,11 @@
 {
- "n": 2026122302,
+ "n": 2026122303,
  "patch": "19.2",
  "day": "23/12/2026",
  "comps": [
   {
    "id": "ashe",
-   "m": 4.19,
+   "m": 4.18,
    "loi": [
     "Big Grab Bag",
     "Rolling For Days",
@@ -80,7 +80,14 @@
      "Annie",
      "Taric",
      "Ziggs",
-     "Zoe"
+     "Yunara"
+    ],
+    "5": [
+     "Ashe",
+     "Ziggs",
+     "Taric",
+     "Annie",
+     "Kobuko"
     ],
     "6": [
      "Annie",
@@ -91,13 +98,34 @@
      "Syndra"
     ],
     "7": [
+     "Ziggs",
+     "Syndra",
+     "Yorick",
+     "Taric",
+     "Ashe",
+     "Annie",
+     "Lulu"
+    ],
+    "8": [
+     "Zac",
      "Annie",
      "Taric",
-     "Ziggs",
-     "Lulu",
+     "Yorick",
      "Ashe",
+     "Lulu",
+     "Ziggs",
+     "Syndra"
+    ],
+    "9": [
+     "Zac",
+     "Annie",
+     "Taric",
+     "Yorick",
+     "Ashe",
+     "Lulu",
+     "Ziggs",
      "Syndra",
-     "Zac"
+     "Zoe"
     ]
    },
    "plan": [
@@ -123,11 +151,45 @@
     "Lõi giảm giá hoặc thêm lượt roll",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Chơi khi có sớm nhiều Annie và Taric, có Găng và Kiếm. Ashe, Lulu và Zac cần mở khóa."
+   "note": "Chơi khi có sớm nhiều Annie và Taric, có Găng và Kiếm. Ashe, Lulu và Zac cần mở khóa.",
+   "mk": {
+    "4": [
+     [
+      "Ashe",
+      "Đưa 2 món đồ cho Taric.",
+      5
+     ],
+     [
+      "Kobuko",
+      "Nâng Ziggs lên 2 sao và đưa 1 món đồ.",
+      5
+     ]
+    ],
+    "5": [
+     [
+      "Lulu",
+      "Giữ tộc Hyperpop đang kích để tướng Hyperpop dùng kỹ năng đủ 10 lần. Đang có Ziggs và Kobuko.",
+      6
+     ]
+    ],
+    "7": [
+     [
+      "Zac",
+      "Để đủ 5 tướng Beach Pop hoặc Dũng Sĩ trên sân: Syndra, Yorick, Taric, Ashe và Annie.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.18,
+    9.47,
+    57.68,
+    "Vừa"
+   ]
   },
   {
    "id": "qiyana",
-   "m": 4.22,
+   "m": 4.28,
    "loi": [
     "High Rolling",
     "Renegade Circlet",
@@ -205,12 +267,19 @@
      "Gragas",
      "Qiyana"
     ],
-    "6": [
+    "5": [
      "Lillia",
      "Kennen",
      "Gragas",
      "Qiyana",
+     "Ekko"
+    ],
+    "6": [
+     "Gragas",
+     "Lillia",
+     "Kennen",
      "Ekko",
+     "Qiyana",
      "Evelynn"
     ],
     "7": [
@@ -220,7 +289,28 @@
      "Qiyana",
      "Ekko",
      "Evelynn",
-     "Graves"
+     "Neeko"
+    ],
+    "8": [
+     "Gragas",
+     "Lillia",
+     "Kennen",
+     "Ekko",
+     "Qiyana",
+     "Graves",
+     "Evelynn",
+     "Aurora"
+    ],
+    "9": [
+     "Gragas",
+     "Lillia",
+     "Kennen",
+     "Ekko",
+     "Qiyana",
+     "Graves",
+     "Evelynn",
+     "Aurora",
+     "Neeko"
     ]
    },
    "plan": [
@@ -247,14 +337,29 @@
    ],
    "aug": [
     "High Rolling (Vàng): Ngoại Đạo hạ địch có thể rơi đồ",
-    "Renegade Circlet hoặc Renegade Crown (Kim Cương)",
+    "Renegade Circvar hoặc Renegade Crown (Kim Cương)",
     "Lõi thêm Nước mắt hoặc Găng"
    ],
-   "note": "Ưu tiên Nước mắt và Găng để ghép 2 Bàn Tay Công Lý. Evelynn cần mở khóa."
+   "note": "Ưu tiên Nước mắt và Găng để ghép 2 Bàn Tay Công Lý. Evelynn cần mở khóa.",
+   "mk": {
+    "5": [
+     [
+      "Evelynn",
+      "Để đủ 3 tướng K/DA hoặc Ngoại Đạo trên sân: Lillia, Gragas và Qiyana.",
+      6
+     ]
+    ]
+   },
+   "tk": [
+    4.28,
+    12.67,
+    54.79,
+    "Cao"
+   ]
   },
   {
    "id": "draven",
-   "m": 4.25,
+   "m": 4.26,
    "loi": [
     "Illbeats Circlet",
     "Illbeats Crown",
@@ -326,10 +431,17 @@
    ],
    "lv": {
     "4": [
-     "Illaoi",
+     "Karthus",
      "Olaf",
      "Gnar",
-     "Gragas"
+     "Annie"
+    ],
+    "5": [
+     "Braum",
+     "Karthus",
+     "Gnar",
+     "Olaf",
+     "Draven"
     ],
     "6": [
      "Illaoi",
@@ -342,11 +454,32 @@
     "7": [
      "Illaoi",
      "Olaf",
-     "Swain",
+     "Gnar",
      "Braum",
      "Draven",
      "Kai'Sa",
-     "Gnar"
+     "Swain"
+    ],
+    "8": [
+     "Braum",
+     "Illaoi",
+     "Swain",
+     "Olaf",
+     "Draven",
+     "Kai'Sa",
+     "Vayne",
+     "Yuumi"
+    ],
+    "9": [
+     "Braum",
+     "Illaoi",
+     "Swain",
+     "Olaf",
+     "Draven",
+     "Kai'Sa",
+     "Vayne",
+     "Yuumi",
+     "Varus"
     ]
    },
    "plan": [
@@ -368,15 +501,30 @@
     ]
    ],
    "aug": [
-    "Illbeats Circlet hoặc Illbeats Crown (Kim Cương)",
+    "Illbeats Circvar hoặc Illbeats Crown (Kim Cương)",
     "Lõi thêm Kiếm hoặc Cung",
     "Lõi kinh tế, vì cần roll nhiều"
    ],
-   "note": "Nhiều Kiếm thì dồn đồ cho Draven, nhiều Cung thì dồn cho Kai'Sa. Đừng lên 8 trước khi chủ lực đủ 3 sao. Vayne cần mở khóa."
+   "note": "Nhiều Kiếm thì dồn đồ cho Draven, nhiều Cung thì dồn cho Kai'Sa. Đừng lên 8 trước khi chủ lực đủ 3 sao. Vayne cần mở khóa.",
+   "mk": {
+    "7": [
+     [
+      "Vayne",
+      "Đủ tổng 5 sao: Olaf 2 sao, Gnar 2 sao, Draven 2 sao, Kai'Sa 2 sao và Swain 2 sao.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.26,
+    16.3,
+    53.4,
+    "Cao"
+   ]
   },
   {
    "id": "jhin",
-   "m": 4.2,
+   "m": 4.26,
    "loi": [
     "Classical Circlet",
     "Classical Crown",
@@ -456,19 +604,45 @@
    "lv": {
     "4": [
      "Nasus",
+     "Lucian",
      "Katarina",
-     "Samira",
-     "Renata Glasc"
+     "Ezreal"
     ],
-    "6": [
+    "5": [
      "Nasus",
      "Katarina",
      "Samira",
      "Renata Glasc",
+     "Viego"
+    ],
+    "6": [
+     "K'Sante",
+     "Samira",
+     "Viego",
+     "Renata Glasc",
+     "Katarina",
+     "Nasus"
+    ],
+    "7": [
+     "Thresh",
+     "Nasus",
      "Galio",
+     "K'Sante",
+     "Jhin",
+     "Renata Glasc",
      "Lucian"
     ],
     "8": [
+     "Renata Glasc",
+     "Nasus",
+     "Galio",
+     "K'Sante",
+     "Jhin",
+     "Mel",
+     "Thresh",
+     "Lucian"
+    ],
+    "9": [
      "Thresh",
      "Nasus",
      "Galio",
@@ -476,7 +650,8 @@
      "Jhin",
      "Vladimir",
      "Mel",
-     "Lucian"
+     "Lucian",
+     "Senna"
     ]
    },
    "plan": [
@@ -502,15 +677,58 @@
     ]
    ],
    "aug": [
-    "Classical Circlet hoặc Classical Crown (Kim Cương)",
+    "Classical Circvar hoặc Classical Crown (Kim Cương)",
     "Hedge Fund (Kim Cương): 22 vàng, lãi tối đa 10",
     "Lõi kinh nghiệm hoặc vàng"
    ],
-   "note": "Nên giữ máu tốt ở đầu trận. Thresh, Vladimir và Smeech cần mở khóa."
+   "note": "Nên giữ máu tốt ở đầu trận. Thresh, Vladimir và Smeech cần mở khóa.",
+   "mk": {
+    "4": [
+     [
+      "Samira",
+      "Đưa 2 món đồ cho Nasus.",
+      5
+     ]
+    ],
+    "5": [
+     [
+      "Thresh",
+      "Giữ tộc Cổ Điển đang kích để mê hoặc địch đủ 275 giây. Đang có Nasus, Katarina, Samira và Renata Glasc.",
+      7
+     ]
+    ],
+    "6": [
+     [
+      "Thresh",
+      "Giữ tộc Cổ Điển đang kích để mê hoặc địch đủ 275 giây. Đang có Samira, Renata Glasc, Katarina và Nasus.",
+      7
+     ]
+    ],
+    "8": [
+     [
+      "Vladimir",
+      "Một trận chỉ để 1 tướng ở hai hàng trước, còn lại xếp hai hàng sau.",
+      9
+     ]
+    ],
+    "9": [
+     [
+      "Smeech",
+      "Kích cùng lúc 9 tộc hệ: Cổ Điển, Hát Chính, Vệ Sĩ, Jazz, Heartsteel, Encore, Pháp Sư, R&B, Hitmaker.",
+      0
+     ]
+    ]
+   },
+   "tk": [
+    4.26,
+    15.15,
+    54.17,
+    "Cao"
+   ]
   },
   {
    "id": "vayne",
-   "m": 4.35,
+   "m": 4.4,
    "loi": [
     "Pentakill Crown",
     "Rock Crown",
@@ -592,14 +810,21 @@
      "Olaf",
      "Taric",
      "Gnar",
-     "Gragas"
+     "Karthus"
     ],
-    "6": [
+    "5": [
      "Olaf",
      "Taric",
      "Gnar",
-     "Gragas",
+     "Ziggs",
+     "Karthus"
+    ],
+    "6": [
+     "Karthus",
      "Braum",
+     "Gnar",
+     "Taric",
+     "Olaf",
      "Draven"
     ],
     "7": [
@@ -607,9 +832,30 @@
      "Taric",
      "Gnar",
      "Graves",
+     "Yorick",
+     "Draven",
+     "Braum"
+    ],
+    "8": [
+     "Zac",
+     "Pyke",
+     "Yorick",
+     "Graves",
+     "Gnar",
+     "Taric",
+     "Olaf",
+     "Vayne"
+    ],
+    "9": [
      "Zac",
      "Yorick",
-     "Vayne"
+     "Taric",
+     "Olaf",
+     "Graves",
+     "Pyke",
+     "Vayne",
+     "Gnar",
+     "Twisted Fate"
     ]
    },
    "plan": [
@@ -635,11 +881,36 @@
     "Lõi thêm Cung",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Hợp khi đầu trận có nhiều Cung. Vayne, Zac và Pyke cần mở khóa."
+   "note": "Hợp khi đầu trận có nhiều Cung. Vayne, Zac và Pyke cần mở khóa.",
+   "mk": {
+    "7": [
+     [
+      "Zac",
+      "Để đủ 5 tướng Beach Pop hoặc Dũng Sĩ trên sân: Olaf, Taric, Graves, Yorick và Braum.",
+      8
+     ],
+     [
+      "Pyke",
+      "Kết thúc một trận khi có từ 85 vàng, rồi mới tiêu để lên cấp 8.",
+      8
+     ],
+     [
+      "Vayne",
+      "Đủ tổng 5 sao: Olaf 2 sao, Gnar 2 sao và Draven 2 sao.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.4,
+    9.73,
+    53.18,
+    "Cao"
+   ]
   },
   {
    "id": "xayah",
-   "m": 4.55,
+   "m": 4.66,
    "loi": [
     "Hedge Fund",
     "Knowledge Download",
@@ -722,23 +993,50 @@
      "Lucian",
      "Ezreal"
     ],
+    "5": [
+     "Ezreal",
+     "Lucian",
+     "Elise",
+     "Sett",
+     "K'Sante"
+    ],
     "6": [
      "Sett",
      "K'Sante",
      "Lucian",
      "Ezreal",
-     "Kennen",
+     "Galio",
      "Senna"
+    ],
+    "7": [
+     "K'Sante",
+     "Xayah",
+     "Galio",
+     "Kayn",
+     "Ezreal",
+     "Lucian",
+     "Sett"
     ],
     "8": [
      "Wukong",
      "Leona",
      "K'Sante",
-     "Dr. Mundo",
+     "Ezreal",
      "Xayah",
      "Janna",
      "Alune",
      "Lucian"
+    ],
+    "9": [
+     "Wukong",
+     "Leona",
+     "K'Sante",
+     "Dr. Mundo",
+     "Lee Sin",
+     "Xayah",
+     "Miss Fortune",
+     "Janna",
+     "Alune"
     ]
    },
    "plan": [
@@ -768,11 +1066,48 @@
     "Lõi kinh nghiệm hoặc vàng",
     "Lõi thêm mảnh đồ"
    ],
-   "note": "Cần nhiều vàng, chỉ nên theo khi còn nhiều máu ở vòng 4. Wukong, Alune, Lee Sin và Janna cần mở khóa."
+   "note": "Cần nhiều vàng, chỉ nên theo khi còn nhiều máu ở vòng 4. Wukong, Alune, Lee Sin và Janna cần mở khóa.",
+   "mk": {
+    "7": [
+     [
+      "Wukong",
+      "Để Xayah trên sân tới khi đội gây đủ 25.000 sát thương.",
+      8
+     ],
+     [
+      "Lee Sin",
+      "Để Xayah trên sân và thắng để gây đủ 40 sát thương lên người chơi khác.",
+      9
+     ],
+     [
+      "Janna",
+      "Để Xayah trên sân và giữ 50 vàng trong 5 vòng để nhận đủ 25 vàng lãi.",
+      8
+     ],
+     [
+      "Alune",
+      "Để đủ 4 tướng Heartsteel hoặc Phi Thường trên sân: K'Sante, Kayn, Ezreal và Sett.",
+      8
+     ]
+    ],
+    "8": [
+     [
+      "Lee Sin",
+      "Để Xayah trên sân và thắng để gây đủ 40 sát thương lên người chơi khác.",
+      9
+     ]
+    ]
+   },
+   "tk": [
+    4.66,
+    14.78,
+    45.67,
+    "Vừa"
+   ]
   },
   {
    "id": "ahri",
-   "m": 4.38,
+   "m": 4.44,
    "loi": [
     "K/DA Circlet",
     "K/DA Crown",
@@ -856,22 +1191,50 @@
      "Neeko",
      "Lucian"
     ],
-    "6": [
+    "5": [
      "Illaoi",
      "Lillia",
      "Neeko",
      "Lucian",
+     "Galio"
+    ],
+    "6": [
+     "Illaoi",
+     "K'Sante",
      "Galio",
-     "K'Sante"
+     "Lillia",
+     "Neeko",
+     "Lucian"
     ],
     "7": [
      "Illaoi",
-     "Leona",
+     "Yuumi",
      "Lucian",
      "Galio",
      "K'Sante",
      "Garen",
      "Ahri"
+    ],
+    "8": [
+     "Illaoi",
+     "Yuumi",
+     "Lucian",
+     "Galio",
+     "K'Sante",
+     "Garen",
+     "Ahri",
+     "Leona"
+    ],
+    "9": [
+     "Garen",
+     "Leona",
+     "K'Sante",
+     "Illaoi",
+     "Galio",
+     "Ahri",
+     "Yuumi",
+     "Lucian",
+     "Senna"
     ]
    },
    "plan": [
@@ -894,14 +1257,29 @@
    ],
    "aug": [
     "Lõi thêm Gậy hoặc Nước mắt",
-    "K/DA Circlet hoặc K/DA Crown (Kim Cương)",
+    "K/DA Circvar hoặc K/DA Crown (Kim Cương)",
     "Lõi kinh tế"
    ],
-   "note": "Hợp khi đầu trận có nhiều Gậy và Nước mắt."
+   "note": "Hợp khi đầu trận có nhiều Gậy và Nước mắt.",
+   "mk": {
+    "9": [
+     [
+      "Smeech",
+      "Kích cùng lúc 9 tộc hệ: Biên Đạo, K/DA, Vệ Sĩ, Heartsteel, Illbeats, Hát Chính, Jazz, Encore, Hitmaker.",
+      0
+     ]
+    ]
+   },
+   "tk": [
+    4.44,
+    14.41,
+    50.83,
+    "Cao"
+   ]
   },
   {
    "id": "kayle",
-   "m": 4.22,
+   "m": 4.27,
    "loi": [
     "Swiftstriker Crown",
     "Pentakill Crown",
@@ -982,9 +1360,16 @@
    "lv": {
     "4": [
      "Olaf",
-     "Varus",
+     "Karthus",
      "Gnar",
-     "Yunara"
+     "Annie"
+    ],
+    "5": [
+     "Olaf",
+     "Karthus",
+     "Gnar",
+     "Swain",
+     "Varus"
     ],
     "6": [
      "Olaf",
@@ -992,17 +1377,37 @@
      "Galio",
      "Bard",
      "Ziggs",
-     "Camille"
+     "Varus"
     ],
-    "8": [
-     "Kayle",
-     "Mel",
-     "Yorick",
+    "7": [
      "Olaf",
      "Swain",
      "Galio",
      "Bard",
+     "Ziggs",
+     "Yorick",
      "Locke"
+    ],
+    "8": [
+     "Olaf",
+     "Swain",
+     "Galio",
+     "Bard",
+     "Mel",
+     "Yorick",
+     "Locke",
+     "Kayle"
+    ],
+    "9": [
+     "Yorick",
+     "Galio",
+     "Swain",
+     "Olaf",
+     "Locke",
+     "Kayle",
+     "Mel",
+     "Bard",
+     "Kayn"
     ]
    },
    "plan": [
@@ -1028,11 +1433,33 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Hợp khi đầu trận có nhiều Gậy, Găng và Cung."
+   "note": "Hợp khi đầu trận có nhiều Gậy, Găng và Cung.",
+   "mk": {
+    "7": [
+     [
+      "Kayle",
+      "Để đủ 4 tướng Pentakill hoặc Tốc Kích trên sân: Olaf, Bard, Ziggs và Yorick.",
+      8
+     ]
+    ],
+    "9": [
+     [
+      "Smeech",
+      "Kích cùng lúc 9 tộc hệ: Pentakill, Dũng Sĩ, Jazz, Hát Chính, Rock, Pháp Sư, Tốc Kích, R&B, Heartsteel.",
+      0
+     ]
+    ]
+   },
+   "tk": [
+    4.27,
+    9.31,
+    55.79,
+    "Cao"
+   ]
   },
   {
    "id": "morde",
-   "m": 4.23,
+   "m": 4.16,
    "loi": [
     "Pentakill Circlet",
     "Pentakill Crown",
@@ -1115,7 +1542,14 @@
      "Olaf",
      "Gnar",
      "Karthus",
-     "Taric"
+     "Annie"
+    ],
+    "5": [
+     "Annie",
+     "Karthus",
+     "Gnar",
+     "Olaf",
+     "Draven"
     ],
     "6": [
      "Olaf",
@@ -1123,17 +1557,37 @@
      "Karthus",
      "Viego",
      "Annie",
-     "Swain"
+     "Draven"
+    ],
+    "7": [
+     "Olaf",
+     "Gnar",
+     "Karthus",
+     "Viego",
+     "Mel",
+     "Garen",
+     "Yorick"
     ],
     "8": [
-     "Mordekaiser",
+     "Olaf",
+     "Briar",
+     "Karthus",
+     "Viego",
      "Mel",
+     "Garen",
+     "Yorick",
+     "Mordekaiser"
+    ],
+    "9": [
      "Yorick",
      "Garen",
-     "Viego",
-     "Karthus",
      "Olaf",
-     "Rell"
+     "Rell",
+     "Mordekaiser",
+     "Viego",
+     "Nidalee",
+     "Mel",
+     "Karthus"
     ]
    },
    "plan": [
@@ -1159,11 +1613,26 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Cần giữ máu tốt để lên cấp 9. Gom tướng Pentakill sớm để mở Mordekaiser."
+   "note": "Cần giữ máu tốt để lên cấp 9. Gom tướng Pentakill sớm để mở Mordekaiser.",
+   "mk": {
+    "7": [
+     [
+      "Mordekaiser",
+      "Đủ tổng 9 sao: Olaf 2 sao, Gnar 2 sao, Karthus 2 sao, Viego 2 sao và Yorick 1 sao.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.16,
+    14.68,
+    55.74,
+    "Vừa"
+   ]
   },
   {
    "id": "jax",
-   "m": 4.28,
+   "m": 4.38,
    "loi": [
     "Bodyguard Training",
     "Rolling For Days",
@@ -1236,9 +1705,16 @@
    "lv": {
     "4": [
      "Jax",
+     "Nasus",
      "Kennen",
-     "Lillia",
-     "Nasus"
+     "Lillia"
+    ],
+    "5": [
+     "Seraphine",
+     "Nasus",
+     "Kennen",
+     "Jax",
+     "Lillia"
     ],
     "6": [
      "Jax",
@@ -1256,6 +1732,27 @@
      "Seraphine",
      "K'Sante",
      "Leona"
+    ],
+    "8": [
+     "Nasus",
+     "Kennen",
+     "Lillia",
+     "Leona",
+     "K'Sante",
+     "Jax",
+     "Vi",
+     "Seraphine"
+    ],
+    "9": [
+     "Nasus",
+     "Kennen",
+     "Lillia",
+     "Leona",
+     "K'Sante",
+     "Jax",
+     "Vi",
+     "Seraphine",
+     "Yunara"
     ]
    },
    "plan": [
@@ -1281,11 +1778,26 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Nhớ đổi cửa hàng 4 lần trước vòng đi chợ 2-4 để có Seraphine."
+   "note": "Nhớ đổi cửa hàng 4 lần trước vòng đi chợ 2-4 để có Seraphine.",
+   "mk": {
+    "4": [
+     [
+      "Seraphine",
+      "Đổi cửa hàng 4 lần trước vòng đi chợ 2-4.",
+      5
+     ]
+    ]
+   },
+   "tk": [
+    4.38,
+    16.74,
+    51.73,
+    "Cao"
+   ]
   },
   {
    "id": "jinxjazz",
-   "m": 4.34,
+   "m": 4.35,
    "loi": [
     "Jazz Circlet",
     "Jazz Crown",
@@ -1367,26 +1879,53 @@
     "4": [
      "Elise",
      "Annie",
-     "Lucian",
+     "Ziggs",
+     "Yunara"
+    ],
+    "5": [
+     "Yunara",
+     "Ziggs",
+     "Annie",
+     "Elise",
      "Illaoi"
     ],
     "6": [
+     "Yunara",
+     "Ziggs",
+     "Annie",
+     "Elise",
+     "Galio",
+     "Lucian"
+    ],
+    "7": [
      "Elise",
      "Annie",
      "Lucian",
      "Galio",
      "Braum",
-     "Bard"
+     "Yuumi",
+     "Yunara"
     ],
     "8": [
-     "Jinx",
+     "Braum",
      "Yuumi",
+     "Shyvana",
+     "Galio",
+     "Lucian",
+     "Jinx",
+     "Mel",
+     "Annie"
+    ],
+    "9": [
      "Shyvana",
      "Galio",
      "Braum",
      "Annie",
+     "Jinx",
+     "Yuumi",
      "Lucian",
-     "Mel"
+     "Mel",
+     "Illaoi"
     ]
    },
    "plan": [
@@ -1412,11 +1951,33 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Hợp khi có nhiều Cung và Găng. Cho Lucian cầm 3 món ở cấp 7 để mở Jinx."
+   "note": "Hợp khi có nhiều Cung và Găng. Cho Lucian cầm 3 món ở cấp 7 để mở Jinx.",
+   "mk": {
+    "7": [
+     [
+      "Jinx",
+      "Đưa 3 món đồ cho Annie.",
+      8
+     ]
+    ],
+    "9": [
+     [
+      "Smeech",
+      "Kích cùng lúc 9 tộc hệ: Ionic Spark, Hát Chính, Jazz, Illbeats, Dũng Sĩ, Pháp Sư, Hitmaker, Encore, R&B.",
+      0
+     ]
+    ]
+   },
+   "tk": [
+    4.35,
+    10,
+    53.48,
+    "Vừa"
+   ]
   },
   {
    "id": "viego",
-   "m": 4.38,
+   "m": 4.37,
    "loi": [
     "Slayer Circlet",
     "Slayer Crown",
@@ -1490,26 +2051,54 @@
    "lv": {
     "4": [
      "Kayn",
-     "Katarina",
+     "Ezreal",
      "Camille",
      "Sett"
     ],
-    "6": [
+    "5": [
      "Kayn",
      "Katarina",
      "Camille",
-     "Viego",
+     "Renata Glasc",
+     "Viego"
+    ],
+    "6": [
+     "Katarina",
+     "Renata Glasc",
+     "Camille",
+     "Kayn",
      "Briar",
-     "K'Sante"
+     "Viego"
     ],
     "7": [
+     "Nasus",
+     "Renata Glasc",
+     "Yone",
      "Kayn",
-     "Camille",
+     "Briar",
+     "Viego",
+     "K'Sante"
+    ],
+    "8": [
+     "Amumu",
+     "K'Sante",
+     "Yone",
      "Viego",
      "Briar",
-     "K'Sante",
+     "Yasuo",
+     "Kayn",
+     "Camille"
+    ],
+    "9": [
      "Amumu",
-     "Yone"
+     "K'Sante",
+     "Yone",
+     "Viego",
+     "Briar",
+     "Yasuo",
+     "Kayn",
+     "Camille",
+     "Kennen"
     ]
    },
    "plan": [
@@ -1535,11 +2124,26 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Dễ chơi. Để Amumu đứng một mình, không ai đứng cạnh, để tộc Emo có tác dụng."
+   "note": "Dễ chơi. Để Amumu đứng một mình, không ai đứng cạnh, để tộc Emo có tác dụng.",
+   "mk": {
+    "7": [
+     [
+      "Yasuo",
+      "Đủ tổng 6 sao: Yone 1 sao, Kayn 2 sao, Briar 2 sao và Viego 2 sao.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.37,
+    11.52,
+    52.15,
+    "Vừa"
+   ]
   },
   {
    "id": "yone",
-   "m": 4.33,
+   "m": 4.36,
    "loi": [
     "Slayer Circlet",
     "Slayer Crown",
@@ -1613,27 +2217,54 @@
    "lv": {
     "4": [
      "Kayn",
-     "Katarina",
+     "Ezreal",
      "Camille",
      "Sett"
     ],
+    "5": [
+     "Kayn",
+     "Ezreal",
+     "Camille",
+     "Sett",
+     "Neeko"
+    ],
     "6": [
      "Kayn",
-     "Katarina",
+     "Sett",
      "Camille",
      "Viego",
      "Briar",
      "K'Sante"
     ],
+    "7": [
+     "Kayn",
+     "Yone",
+     "Camille",
+     "Viego",
+     "Briar",
+     "K'Sante",
+     "Garen"
+    ],
     "8": [
+     "Garen",
      "Yone",
      "Yasuo",
-     "Garen",
-     "Briar",
      "Viego",
+     "Briar",
      "Camille",
      "Kayn",
-     "Aphelios"
+     "K'Sante"
+    ],
+    "9": [
+     "Garen",
+     "Yone",
+     "Yasuo",
+     "Viego",
+     "Briar",
+     "Aphelios",
+     "Camille",
+     "Kayn",
+     "Renata Glasc"
     ]
    },
    "plan": [
@@ -1659,11 +2290,33 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Có Yone 2 sao là mở được Aphelios."
+   "note": "Có Yone 2 sao là mở được Aphelios.",
+   "mk": {
+    "7": [
+     [
+      "Yasuo",
+      "Đủ tổng 6 sao: Kayn 2 sao, Yone 1 sao, Camille 2 sao, Viego 2 sao và Briar 2 sao.",
+      8
+     ]
+    ],
+    "8": [
+     [
+      "Aphelios",
+      "Nâng Yone lên 2 sao.",
+      9
+     ]
+    ]
+   },
+   "tk": [
+    4.36,
+    7.41,
+    53.64,
+    "Ít"
+   ]
   },
   {
    "id": "yuumi",
-   "m": 4.37,
+   "m": 4.42,
    "loi": [
     "Flowing Tears",
     "Lifeguard on Duty",
@@ -1748,23 +2401,50 @@
      "Annie",
      "Gragas"
     ],
-    "6": [
+    "5": [
      "Olaf",
      "Taric",
      "Annie",
-     "Gragas",
-     "Braum",
+     "Syndra",
      "Zoe"
     ],
+    "6": [
+     "Braum",
+     "Taric",
+     "Annie",
+     "Zoe",
+     "Olaf",
+     "Syndra"
+    ],
+    "7": [
+     "Braum",
+     "Taric",
+     "Annie",
+     "Zoe",
+     "Olaf",
+     "Syndra",
+     "Yuumi"
+    ],
     "8": [
-     "Yuumi",
      "Zac",
      "Yorick",
      "Braum",
      "Taric",
      "Annie",
+     "Taliyah",
+     "Yuumi",
+     "Mel"
+    ],
+    "9": [
+     "Zac",
+     "Yorick",
+     "Braum",
+     "Taric",
+     "Annie",
+     "Vi",
+     "Yuumi",
      "Mel",
-     "Vi"
+     "Taliyah"
     ]
    },
    "plan": [
@@ -1790,11 +2470,45 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Có 5 tướng Dũng Sĩ khác nhau ở cấp 7 là mở được Zac."
+   "note": "Có 5 tướng Dũng Sĩ khác nhau ở cấp 7 là mở được Zac.",
+   "mk": {
+    "5": [
+     [
+      "Taliyah",
+      "Mỗi vòng đặt một tướng có mức giá khác nhau vào ô Beach Pop đầu trận. Đang có Taric, Syndra và Zoe.",
+      8
+     ]
+    ],
+    "6": [
+     [
+      "Taliyah",
+      "Mỗi vòng đặt một tướng có mức giá khác nhau vào ô Beach Pop đầu trận. Đang có Taric, Zoe và Syndra.",
+      8
+     ]
+    ],
+    "7": [
+     [
+      "Zac",
+      "Để đủ 5 tướng Beach Pop hoặc Dũng Sĩ trên sân: Braum, Taric, Annie, Zoe và Olaf.",
+      8
+     ],
+     [
+      "Taliyah",
+      "Mỗi vòng đặt một tướng có mức giá khác nhau vào ô Beach Pop đầu trận. Đang có Taric, Zoe và Syndra.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.42,
+    12.49,
+    51.85,
+    "Ít"
+   ]
   },
   {
    "id": "taliyah",
-   "m": 4.46,
+   "m": 4.53,
    "loi": [
     "Beach Pop Circlet",
     "Beach Pop Crown",
@@ -1879,13 +2593,29 @@
      "Renekton",
      "Illaoi"
     ],
+    "5": [
+     "Taric",
+     "Zoe",
+     "Renekton",
+     "Illaoi",
+     "Annie"
+    ],
     "6": [
+     "Annie",
+     "Renekton",
+     "Illaoi",
+     "Syndra",
+     "Taric",
+     "Zoe"
+    ],
+    "7": [
      "Taric",
      "Zoe",
      "Renekton",
      "Illaoi",
      "Syndra",
-     "Ashe"
+     "Annie",
+     "Graves"
     ],
     "8": [
      "Zac",
@@ -1893,6 +2623,17 @@
      "Taric",
      "Illaoi",
      "Graves",
+     "Taliyah",
+     "Yuumi",
+     "Syndra"
+    ],
+    "9": [
+     "Zac",
+     "Renekton",
+     "Taric",
+     "Illaoi",
+     "Graves",
+     "Pyke",
      "Taliyah",
      "Yuumi",
      "Syndra"
@@ -1921,11 +2662,50 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Mạnh khi lên được cấp 9. Nhớ xếp mỗi mức giá một tướng lên ô Beach Pop để mở Taliyah."
+   "note": "Mạnh khi lên được cấp 9. Nhớ xếp mỗi mức giá một tướng lên ô Beach Pop để mở Taliyah.",
+   "mk": {
+    "5": [
+     [
+      "Taliyah",
+      "Mỗi vòng đặt một tướng có mức giá khác nhau vào ô Beach Pop đầu trận. Đang có Taric, Zoe và Renekton.",
+      8
+     ]
+    ],
+    "6": [
+     [
+      "Taliyah",
+      "Mỗi vòng đặt một tướng có mức giá khác nhau vào ô Beach Pop đầu trận. Đang có Renekton, Syndra, Taric và Zoe.",
+      8
+     ]
+    ],
+    "7": [
+     [
+      "Zac",
+      "Để đủ 5 tướng Beach Pop hoặc Dũng Sĩ trên sân: Taric, Zoe, Renekton, Syndra và Annie.",
+      8
+     ],
+     [
+      "Pyke",
+      "Kết thúc một trận khi có từ 85 vàng, rồi mới tiêu để lên cấp 8.",
+      8
+     ],
+     [
+      "Taliyah",
+      "Mỗi vòng đặt một tướng có mức giá khác nhau vào ô Beach Pop đầu trận. Đang có Taric, Zoe, Renekton, Syndra và Graves.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.53,
+    10.03,
+    49.83,
+    "Vừa"
+   ]
   },
   {
    "id": "jinxis",
-   "m": 4.5,
+   "m": 4.44,
    "loi": [
     "Ionic Spark Circlet",
     "Ionic Spark Crown",
@@ -2001,25 +2781,52 @@
      "Elise",
      "Yunara",
      "Annie",
-     "Lux"
+     "Ziggs"
+    ],
+    "5": [
+     "Ziggs",
+     "Annie",
+     "Yunara",
+     "Elise",
+     "Sett"
     ],
     "6": [
+     "Ziggs",
+     "Annie",
+     "Yunara",
+     "Elise",
+     "Tibbers",
+     "Lux"
+    ],
+    "7": [
      "Elise",
      "Yunara",
      "Annie",
      "Lux",
-     "Tibbers",
-     "Briar"
+     "Ekko",
+     "Ziggs",
+     "Shyvana"
     ],
     "8": [
-     "Jinx",
      "Shyvana",
-     "Gwen",
      "Tibbers",
      "Annie",
      "Leona",
+     "Gwen",
+     "Jinx",
+     "Miss Fortune",
+     "Aurora"
+    ],
+    "9": [
+     "Shyvana",
+     "Tibbers",
+     "Annie",
+     "Leona",
+     "Gwen",
+     "Jinx",
+     "Miss Fortune",
      "Aurora",
-     "Miss Fortune"
+     "Elise"
     ]
    },
    "plan": [
@@ -2045,11 +2852,50 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Hợp khi có Ấn Ionic Spark hoặc nhiều tướng Ionic Spark ở đầu trận."
+   "note": "Hợp khi có Ấn Ionic Spark hoặc nhiều tướng Ionic Spark ở đầu trận.",
+   "mk": {
+    "5": [
+     [
+      "Tibbers",
+      "Nâng Annie lên 2 sao và đưa 1 món đồ.",
+      6
+     ],
+     [
+      "Gwen",
+      "Giữ tộc Ionic Spark đang kích để người hâm mộ reo hò đủ 250 lần. Đang có Annie, Yunara và Elise.",
+      8
+     ]
+    ],
+    "6": [
+     [
+      "Gwen",
+      "Giữ tộc Ionic Spark đang kích để người hâm mộ reo hò đủ 250 lần. Đang có Annie, Yunara, Elise, Tibbers và Lux.",
+      8
+     ]
+    ],
+    "7": [
+     [
+      "Gwen",
+      "Giữ tộc Ionic Spark đang kích để người hâm mộ reo hò đủ 250 lần. Đang có Elise, Yunara, Annie, Lux và Shyvana.",
+      8
+     ],
+     [
+      "Jinx",
+      "Đưa 3 món đồ cho Shyvana.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.44,
+    12.86,
+    50.1,
+    "Cao"
+   ]
   },
   {
    "id": "olaf",
-   "m": 4.5,
+   "m": 4.53,
    "loi": [
     "Axe Crescendo",
     "Backup Bows",
@@ -2123,9 +2969,16 @@
    "lv": {
     "4": [
      "Olaf",
-     "Taric",
+     "Gnar",
      "Karthus",
      "Annie"
+    ],
+    "5": [
+     "Olaf",
+     "Taric",
+     "Karthus",
+     "Annie",
+     "Gnar"
     ],
     "6": [
      "Olaf",
@@ -2133,16 +2986,37 @@
      "Karthus",
      "Annie",
      "Braum",
-     "Gragas"
+     "Gnar"
     ],
     "7": [
-     "Olaf",
-     "Taric",
-     "Karthus",
-     "Annie",
+     "Draven",
      "Braum",
-     "Zac",
+     "Annie",
+     "Karthus",
+     "Taric",
+     "Olaf",
      "Yorick"
+    ],
+    "8": [
+     "Zac",
+     "Taric",
+     "Yorick",
+     "Braum",
+     "Annie",
+     "Olaf",
+     "Graves",
+     "Karthus"
+    ],
+    "9": [
+     "Zac",
+     "Taric",
+     "Yorick",
+     "Braum",
+     "Annie",
+     "Olaf",
+     "Graves",
+     "Karthus",
+     "Draven"
     ]
    },
    "plan": [
@@ -2168,11 +3042,26 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Chơi khi nhận lõi Axe Crescendo, biến Olaf thành chủ lực đánh xa. Có lõi này thì để Olaf ở hàng sau."
+   "note": "Chơi khi nhận lõi Axe Crescendo, biến Olaf thành chủ lực đánh xa. Có lõi này thì để Olaf ở hàng sau.",
+   "mk": {
+    "7": [
+     [
+      "Zac",
+      "Để đủ 5 tướng Beach Pop hoặc Dũng Sĩ trên sân: Braum, Annie, Taric, Olaf và Yorick.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.53,
+    5.7,
+    50.9,
+    "Ít"
+   ]
   },
   {
    "id": "renekton",
-   "m": 4.5,
+   "m": 4.79,
    "loi": [
     "Lifeguard on Duty",
     "Swiftstriker Crown",
@@ -2247,25 +3136,53 @@
     "4": [
      "Renekton",
      "Taric",
-     "Jax",
+     "Annie",
      "Zoe"
     ],
-    "6": [
+    "5": [
+     "Zoe",
      "Renekton",
+     "Ashe",
+     "Jax",
+     "Taric"
+    ],
+    "6": [
      "Taric",
      "Jax",
      "Ashe",
+     "Renekton",
      "Galio",
      "Bard"
     ],
     "7": [
-     "Renekton",
+     "Bard",
+     "Zoe",
+     "Annie",
      "Taric",
+     "Galio",
+     "Ashe",
+     "Renekton"
+    ],
+    "8": [
+     "K'Sante",
+     "Taric",
+     "Galio",
+     "Zac",
+     "Renekton",
      "Jax",
      "Ashe",
+     "Bard"
+    ],
+    "9": [
+     "K'Sante",
+     "Taric",
      "Galio",
+     "Zac",
+     "Renekton",
+     "Jax",
+     "Ashe",
      "Bard",
-     "K'Sante"
+     "Zoe"
     ]
    },
    "plan": [
@@ -2291,11 +3208,33 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Cho một tướng Beach Pop cầm 2 món để mở Ashe sớm."
+   "note": "Cho một tướng Beach Pop cầm 2 món để mở Ashe sớm.",
+   "mk": {
+    "4": [
+     [
+      "Ashe",
+      "Đưa 2 món đồ cho Renekton.",
+      5
+     ]
+    ],
+    "7": [
+     [
+      "Zac",
+      "Để đủ 5 tướng Beach Pop hoặc Dũng Sĩ trên sân: Zoe, Annie, Taric, Ashe và Renekton.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.79,
+    4.7,
+    45.1,
+    "Ít"
+   ]
   },
   {
    "id": "hyper",
-   "m": 4.6,
+   "m": 4.65,
    "loi": [
     "Forge A Friend",
     "Missed Connections",
@@ -2369,9 +3308,16 @@
    "lv": {
     "4": [
      "Ziggs",
+     "Elise",
+     "Yunara",
+     "Annie"
+    ],
+    "5": [
+     "Ziggs",
      "Kobuko",
-     "Lulu",
-     "Tristana"
+     "Elise",
+     "Yunara",
+     "Annie"
     ],
     "6": [
      "Ziggs",
@@ -2388,13 +3334,34 @@
      "Tristana",
      "Swain",
      "Seraphine",
-     "Teemo"
+     "Garen"
+    ],
+    "8": [
+     "Garen",
+     "Kobuko",
+     "Swain",
+     "Ziggs",
+     "Teemo",
+     "Seraphine",
+     "Lulu",
+     "Tristana"
+    ],
+    "9": [
+     "Garen",
+     "Kobuko",
+     "Swain",
+     "Ziggs",
+     "Teemo",
+     "Seraphine",
+     "Lulu",
+     "Tristana",
+     "Jax"
     ]
    },
    "plan": [
     [
      "2-1 đến 3-1",
-     "Đánh bằng Ziggs, Kobuko, Lulu, Tristana. Giữ vàng lấy lãi."
+     "Đánh bằng Ziggs, nâng 2 sao và đưa 1 món đồ để mở Kobuko, rồi tới Lulu và Tristana. Giữ vàng lấy lãi."
     ],
     [
      "3-2",
@@ -2414,7 +3381,58 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Nhiều tướng phải mở khóa, nên tìm Ziggs 2 sao thật sớm. Đổi cửa hàng 4 lần trước 2-4 để có Seraphine."
+   "note": "Nhiều tướng phải mở khóa, nên tìm Ziggs 2 sao thật sớm. Đổi cửa hàng 4 lần trước 2-4 để có Seraphine.",
+   "mk": {
+    "4": [
+     [
+      "Kobuko",
+      "Nâng Ziggs lên 2 sao và đưa 1 món đồ.",
+      5
+     ],
+     [
+      "Seraphine",
+      "Đổi cửa hàng 4 lần trước vòng đi chợ 2-4.",
+      5
+     ]
+    ],
+    "5": [
+     [
+      "Teemo",
+      "Giữ tộc Hyperpop đang kích để tích 900 Hype. Đang có Ziggs và Kobuko.",
+      8
+     ],
+     [
+      "Lulu",
+      "Giữ tộc Hyperpop đang kích để tướng Hyperpop dùng kỹ năng đủ 10 lần. Đang có Ziggs và Kobuko.",
+      6
+     ],
+     [
+      "Tristana",
+      "Giữ tộc Hyperpop đang kích và hạ 5 địch. Đang có Ziggs và Kobuko.",
+      6
+     ]
+    ],
+    "6": [
+     [
+      "Teemo",
+      "Giữ tộc Hyperpop đang kích để tích 900 Hype. Đang có Ziggs, Kobuko, Lulu và Tristana.",
+      8
+     ]
+    ],
+    "7": [
+     [
+      "Teemo",
+      "Giữ tộc Hyperpop đang kích để tích 900 Hype. Đang có Ziggs, Kobuko, Lulu và Tristana.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.65,
+    15.06,
+    46.37,
+    "Vừa"
+   ]
   },
   {
    "id": "aphelios",
@@ -2501,25 +3519,52 @@
      "Sett",
      "Kayn",
      "Ezreal",
-     "Kennen"
+     "Neeko"
+    ],
+    "5": [
+     "Sett",
+     "Kayn",
+     "Ezreal",
+     "Neeko",
+     "Elise"
     ],
     "6": [
      "Sett",
-     "Kayn",
+     "Galio",
      "Ezreal",
      "K'Sante",
      "Kennen",
      "Lucian"
     ],
+    "7": [
+     "Sett",
+     "Galio",
+     "Ezreal",
+     "K'Sante",
+     "Kennen",
+     "Lucian",
+     "Kayn"
+    ],
     "8": [
-     "Aphelios",
      "Garen",
      "Leona",
      "K'Sante",
      "Alune",
      "Dr. Mundo",
      "Nidalee",
-     "Twisted Fate"
+     "Ezreal",
+     "Neeko"
+    ],
+    "9": [
+     "Dr. Mundo",
+     "Garen",
+     "Leona",
+     "K'Sante",
+     "Rell",
+     "Nidalee",
+     "Aphelios",
+     "Twisted Fate",
+     "Alune"
     ]
    },
    "plan": [
@@ -2545,11 +3590,27 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Khó chơi, cần nhiều vàng và nhiều máu để lên cấp 9."
+   "note": "Khó chơi, cần nhiều vàng và nhiều máu để lên cấp 9.",
+   "mk": {
+    "7": [
+     [
+      "Alune",
+      "Để đủ 4 tướng Heartsteel hoặc Phi Thường trên sân: Sett, Ezreal, K'Sante và Kayn.",
+      8
+     ]
+    ],
+    "8": [
+     [
+      "Aphelios",
+      "Nâng Alune lên 2 sao.",
+      9
+     ]
+    ]
+   }
   },
   {
    "id": "aurora",
-   "m": 4.58,
+   "m": 4.56,
    "loi": [
     "Rock Circlet",
     "Rock Crown",
@@ -2632,25 +3693,52 @@
      "Olaf",
      "Varus",
      "Camille",
-     "Ziggs"
+     "Ezreal"
+    ],
+    "5": [
+     "Swain",
+     "Ezreal",
+     "Camille",
+     "Olaf",
+     "Varus"
     ],
     "6": [
-     "Olaf",
+     "Ziggs",
      "Varus",
      "Camille",
      "Swain",
      "Galio",
      "Bard"
     ],
-    "8": [
+    "7": [
      "Aurora",
-     "Mel",
      "Locke",
+     "Camille",
      "Swain",
      "Galio",
      "Bard",
+     "Mel"
+    ],
+    "8": [
+     "Mel",
+     "Bard",
+     "Galio",
+     "Swain",
+     "Rell",
+     "Locke",
+     "Aurora",
+     "Pyke"
+    ],
+    "9": [
+     "Swain",
+     "Galio",
      "Alistar",
-     "Rell"
+     "Rell",
+     "Locke",
+     "Pyke",
+     "Aurora",
+     "Mel",
+     "Bard"
     ]
    },
    "plan": [
@@ -2676,7 +3764,27 @@
     "Lõi kinh tế",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Gắn Giáp Lưới cho một tướng dùng kỹ năng ở cấp 7 để mở Alistar."
+   "note": "Gắn Giáp Lưới cho một tướng dùng kỹ năng ở cấp 7 để mở Alistar.",
+   "mk": {
+    "7": [
+     [
+      "Alistar",
+      "Gắn Giáp Lưới cho Locke.",
+      8
+     ],
+     [
+      "Pyke",
+      "Kết thúc một trận khi có từ 85 vàng, rồi mới tiêu để lên cấp 8.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.56,
+    10.23,
+    50.41,
+    "Vừa"
+   ]
   },
   {
    "id": "mordekayle",
@@ -2762,7 +3870,14 @@
      "Olaf",
      "Gnar",
      "Karthus",
-     "Varus"
+     "Annie"
+    ],
+    "5": [
+     "Olaf",
+     "Gnar",
+     "Karthus",
+     "Varus",
+     "Swain"
     ],
     "6": [
      "Olaf",
@@ -2771,6 +3886,36 @@
      "Viego",
      "Swain",
      "Camille"
+    ],
+    "7": [
+     "Camille",
+     "Swain",
+     "Viego",
+     "Karthus",
+     "Gnar",
+     "Olaf",
+     "Yorick"
+    ],
+    "8": [
+     "Yorick",
+     "Olaf",
+     "Swain",
+     "Mordekaiser",
+     "Gnar",
+     "Locke",
+     "Kayle",
+     "Karthus"
+    ],
+    "9": [
+     "Yorick",
+     "Olaf",
+     "Swain",
+     "Mordekaiser",
+     "Viego",
+     "Locke",
+     "Kayle",
+     "Karthus",
+     "Gnar"
     ]
    },
    "plan": [
@@ -2797,7 +3942,27 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Gom tướng Pentakill từ sớm, Kayle giữ đồ tốt cho tới khi có Mordekaiser.",
-   "m": 4.34
+   "m": 4.71,
+   "mk": {
+    "7": [
+     [
+      "Mordekaiser",
+      "Đủ tổng 9 sao: Viego 2 sao, Karthus 2 sao, Gnar 2 sao, Olaf 2 sao và Yorick 1 sao.",
+      8
+     ],
+     [
+      "Kayle",
+      "Để đủ 4 tướng Pentakill hoặc Tốc Kích trên sân: Viego, Karthus, Gnar và Olaf.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.71,
+    9.63,
+    45.72,
+    "Vừa"
+   ]
   },
   {
    "id": "elise",
@@ -2876,7 +4041,14 @@
      "Elise",
      "Annie",
      "Yunara",
-     "Lux"
+     "Ziggs"
+    ],
+    "5": [
+     "Elise",
+     "Annie",
+     "Yunara",
+     "Sett",
+     "Ziggs"
     ],
     "6": [
      "Elise",
@@ -2885,6 +4057,36 @@
      "Lux",
      "Tibbers",
      "Swain"
+    ],
+    "7": [
+     "Swain",
+     "Tibbers",
+     "Lux",
+     "Yunara",
+     "Annie",
+     "Elise",
+     "Jax"
+    ],
+    "8": [
+     "Shyvana",
+     "Tibbers",
+     "Swain",
+     "Annie",
+     "Elise",
+     "Gwen",
+     "Jinx",
+     "Aurora"
+    ],
+    "9": [
+     "Shyvana",
+     "Tibbers",
+     "Swain",
+     "Annie",
+     "Elise",
+     "Gwen",
+     "Jinx",
+     "Aurora",
+     "Lucian"
     ]
    },
    "plan": [
@@ -2911,7 +4113,46 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Chỉ chơi khi nhận lõi Bite Marks, biến Elise thành chủ lực.",
-   "m": 4.37
+   "m": 4.45,
+   "mk": {
+    "5": [
+     [
+      "Tibbers",
+      "Nâng Annie lên 2 sao và đưa 1 món đồ.",
+      6
+     ],
+     [
+      "Gwen",
+      "Giữ tộc Ionic Spark đang kích để người hâm mộ reo hò đủ 250 lần. Đang có Elise, Annie và Yunara.",
+      8
+     ]
+    ],
+    "6": [
+     [
+      "Gwen",
+      "Giữ tộc Ionic Spark đang kích để người hâm mộ reo hò đủ 250 lần. Đang có Elise, Annie, Yunara, Lux và Tibbers.",
+      8
+     ]
+    ],
+    "7": [
+     [
+      "Gwen",
+      "Giữ tộc Ionic Spark đang kích để người hâm mộ reo hò đủ 250 lần. Đang có Tibbers, Lux, Yunara, Annie và Elise.",
+      8
+     ],
+     [
+      "Jinx",
+      "Đưa 3 món đồ cho Elise.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.45,
+    6.2,
+    52.1,
+    "Ít"
+   ]
   },
   {
    "id": "sett",
@@ -2987,18 +4228,55 @@
    ],
    "lv": {
     "4": [
+     "Kayn",
+     "Sett",
+     "Ezreal",
+     "Neeko"
+    ],
+    "5": [
      "Sett",
      "Kayn",
      "Ezreal",
-     "Lillia"
+     "Lillia",
+     "Neeko"
     ],
     "6": [
      "Sett",
      "Kayn",
      "Ezreal",
      "Lillia",
-     "Kennen",
+     "Neeko",
      "K'Sante"
+    ],
+    "7": [
+     "Sett",
+     "Kayn",
+     "Ezreal",
+     "Lillia",
+     "Neeko",
+     "K'Sante",
+     "Yone"
+    ],
+    "8": [
+     "K'Sante",
+     "Leona",
+     "Sett",
+     "Yone",
+     "Kayn",
+     "Alune",
+     "Ezreal",
+     "Neeko"
+    ],
+    "9": [
+     "K'Sante",
+     "Leona",
+     "Sett",
+     "Yone",
+     "Kayn",
+     "Aphelios",
+     "Alune",
+     "Ezreal",
+     "Neeko"
     ]
    },
    "plan": [
@@ -3025,7 +4303,29 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Chỉ chơi khi nhận lõi Punch Line, biến Sett thành chủ lực.",
-   "m": 4.45
+   "m": 4.74,
+   "mk": {
+    "7": [
+     [
+      "Alune",
+      "Để đủ 4 tướng Heartsteel hoặc Phi Thường trên sân: Sett, Kayn, Ezreal và Neeko.",
+      8
+     ]
+    ],
+    "8": [
+     [
+      "Aphelios",
+      "Nâng Alune lên 2 sao.",
+      9
+     ]
+    ]
+   },
+   "tk": [
+    4.74,
+    10.21,
+    45.14,
+    "Cao"
+   ]
   },
   {
    "id": "kaisa",
@@ -3111,7 +4411,14 @@
      "Olaf",
      "Gnar",
      "Gragas",
-     "Lillia"
+     "Karthus"
+    ],
+    "5": [
+     "Kai'Sa",
+     "Gragas",
+     "Gnar",
+     "Karthus",
+     "Olaf"
     ],
     "6": [
      "Olaf",
@@ -3120,6 +4427,36 @@
      "Braum",
      "Draven",
      "Kai'Sa"
+    ],
+    "7": [
+     "Olaf",
+     "Gnar",
+     "Gragas",
+     "Braum",
+     "Draven",
+     "Kai'Sa",
+     "Yorick"
+    ],
+    "8": [
+     "Olaf",
+     "Gnar",
+     "Gragas",
+     "Braum",
+     "Draven",
+     "Kai'Sa",
+     "Yorick",
+     "Vayne"
+    ],
+    "9": [
+     "Braum",
+     "Yorick",
+     "Gragas",
+     "Olaf",
+     "Kai'Sa",
+     "Draven",
+     "Gnar",
+     "Vayne",
+     "Twisted Fate"
     ]
    },
    "plan": [
@@ -3146,7 +4483,22 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Chọn thay cho Draven Illbeats khi ra Kai'Sa trước và có nhiều Cung.",
-   "m": 4.5
+   "m": 4.51,
+   "mk": {
+    "7": [
+     [
+      "Vayne",
+      "Đủ tổng 5 sao: Olaf 2 sao, Gnar 2 sao, Draven 2 sao và Kai'Sa 2 sao.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.51,
+    13.3,
+    49.24,
+    "Ít"
+   ]
   },
   {
    "id": "ahrialune",
@@ -3231,16 +4583,53 @@
     "4": [
      "Kayn",
      "Sett",
-     "Lillia",
+     "Ezreal",
      "Neeko"
     ],
-    "6": [
+    "5": [
      "Kayn",
      "Sett",
      "Lillia",
      "Neeko",
+     "Ezreal"
+    ],
+    "6": [
+     "Kayn",
+     "Ezreal",
+     "Lillia",
+     "Neeko",
      "Viego",
      "K'Sante"
+    ],
+    "7": [
+     "Kayn",
+     "Ezreal",
+     "Lillia",
+     "Neeko",
+     "Viego",
+     "K'Sante",
+     "Ahri"
+    ],
+    "8": [
+     "Kayn",
+     "Ezreal",
+     "Leona",
+     "Neeko",
+     "Viego",
+     "K'Sante",
+     "Ahri",
+     "Alune"
+    ],
+    "9": [
+     "Garen",
+     "Leona",
+     "K'Sante",
+     "Dr. Mundo",
+     "Viego",
+     "Yone",
+     "Ahri",
+     "Alune",
+     "Malzahar"
     ]
    },
    "plan": [
@@ -3267,7 +4656,22 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Hợp khi có nhiều Nước mắt và Gậy, đã có Alune.",
-   "m": 4.46
+   "m": 4.71,
+   "mk": {
+    "7": [
+     [
+      "Alune",
+      "Để đủ 4 tướng Heartsteel hoặc Phi Thường trên sân: Kayn, Ezreal, Neeko và K'Sante.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.71,
+    9.52,
+    45.89,
+    "Vừa"
+   ]
   },
   {
    "id": "malz",
@@ -3348,13 +4752,50 @@
      "Lillia",
      "Gragas"
     ],
-    "6": [
-     "Neeko",
-     "Lux",
+    "5": [
+     "Malzahar",
+     "Gragas",
      "Ekko",
+     "Neeko",
+     "Lux"
+    ],
+    "6": [
+     "Amumu",
+     "Gragas",
+     "Ekko",
+     "Neeko",
+     "Malzahar",
+     "Lux"
+    ],
+    "7": [
+     "Ekko",
+     "Neeko",
+     "Braum",
+     "Lux",
      "Malzahar",
      "Amumu",
-     "Braum"
+     "Yuumi"
+    ],
+    "8": [
+     "Ekko",
+     "Braum",
+     "Leona",
+     "Amumu",
+     "Malzahar",
+     "Alune",
+     "Neeko",
+     "Lux"
+    ],
+    "9": [
+     "Ekko",
+     "Braum",
+     "Leona",
+     "Amumu",
+     "Malzahar",
+     "Alune",
+     "Neeko",
+     "Lux",
+     "Yuumi"
     ]
    },
    "plan": [
@@ -3381,7 +4822,22 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Malzahar tự giảm kháng phép nên không cần đồ giảm kháng phép. Để Amumu đứng một mình.",
-   "m": 4.54
+   "m": 4.33,
+   "mk": {
+    "7": [
+     [
+      "Alune",
+      "Để đủ 4 tướng Heartsteel hoặc Phi Thường trên sân: Ekko, Neeko, Lux và Malzahar.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.33,
+    13.28,
+    52.73,
+    "Vừa"
+   ]
   },
   {
    "id": "baron",
@@ -3454,13 +4910,50 @@
      "Lillia",
      "Gragas"
     ],
+    "5": [
+     "Malzahar",
+     "Gragas",
+     "Ekko",
+     "Neeko",
+     "Lux"
+    ],
     "6": [
+     "Malzahar",
+     "Gragas",
+     "Ekko",
      "Neeko",
      "Lux",
+     "Amumu"
+    ],
+    "7": [
      "Ekko",
-     "Malzahar",
+     "Braum",
      "Amumu",
-     "Braum"
+     "Malzahar",
+     "Neeko",
+     "Lux",
+     "Yuumi"
+    ],
+    "8": [
+     "Ekko",
+     "Braum",
+     "Amumu",
+     "Malzahar",
+     "Alune",
+     "Neeko",
+     "Leona",
+     "Yuumi"
+    ],
+    "9": [
+     "Ekko",
+     "Braum",
+     "Amumu",
+     "Malzahar",
+     "Alune",
+     "Neeko",
+     "Leona",
+     "Yuumi",
+     "Lillia"
     ]
    },
    "plan": [
@@ -3487,7 +4980,36 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Gom đủ 5 nhạc cụ trong cửa hàng và để Malzahar gây 60.000 sát thương. Baron chiếm 2 chỗ trong đội.",
-   "m": 4.5
+   "m": 4.35,
+   "mk": {
+    "7": [
+     [
+      "Alune",
+      "Để đủ 4 tướng Heartsteel hoặc Phi Thường trên sân: Ekko, Malzahar, Neeko và Lux.",
+      8
+     ]
+    ],
+    "8": [
+     [
+      "Baron Nashor",
+      "Gom đủ 5 nhạc cụ và để Malzahar gây 60.000 sát thương.",
+      0
+     ]
+    ],
+    "9": [
+     [
+      "Baron Nashor",
+      "Gom đủ 5 nhạc cụ và để Malzahar gây 60.000 sát thương.",
+      0
+     ]
+    ]
+   },
+   "tk": [
+    4.35,
+    12.9,
+    52.5,
+    "Vừa"
+   ]
   },
   {
    "id": "sona",
@@ -3577,18 +5099,55 @@
    ],
    "lv": {
     "4": [
-     "Elise",
+     "Gragas",
      "Annie",
      "Lucian",
      "Neeko"
     ],
-    "6": [
-     "Lucian",
+    "5": [
      "Galio",
+     "Annie",
+     "Lucian",
+     "Neeko",
+     "Gragas"
+    ],
+    "6": [
+     "Galio",
+     "Annie",
+     "Lucian",
+     "Neeko",
+     "Gragas",
+     "Swain"
+    ],
+    "7": [
+     "Galio",
+     "Mel",
+     "Lucian",
+     "Neeko",
+     "K'Sante",
      "Swain",
-     "Bard",
-     "Illaoi",
-     "K'Sante"
+     "Leona"
+    ],
+    "8": [
+     "Galio",
+     "Mel",
+     "Lucian",
+     "Neeko",
+     "K'Sante",
+     "Swain",
+     "Leona",
+     "Dr. Mundo"
+    ],
+    "9": [
+     "Swain",
+     "Mel",
+     "Lucian",
+     "Dr. Mundo",
+     "K'Sante",
+     "Leona",
+     "Neeko",
+     "Lux",
+     "Galio"
     ]
    },
    "plan": [
@@ -3615,7 +5174,28 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Chỉ theo khi rất nhiều vàng và máu. Có đồ và tướng mạnh thì lên thẳng cấp 9, 10.",
-   "m": 4.52
+   "m": 4.52,
+   "mk": {
+    "8": [
+     [
+      "Rakan",
+      "Thắng 4 trận liên tiếp.",
+      9
+     ]
+    ],
+    "9": [
+     [
+      "Smeech",
+      "Kích cùng lúc 9 tộc hệ: Pháp Sư, Hát Chính, R&B, Jazz, Encore, Quản Lý, Heartsteel, Vệ Sĩ, K/DA.",
+      0
+     ],
+     [
+      "Sona",
+      "Từ cấp 10, để tướng Collab được truyền cảm hứng 20 lần khi đấu người chơi.",
+      0
+     ]
+    ]
+   }
   },
   {
    "id": "ahrinida",
@@ -3698,18 +5278,55 @@
    ],
    "lv": {
     "4": [
+     "Ezreal",
+     "Kennen",
+     "Neeko",
+     "Lillia"
+    ],
+    "5": [
+     "Ezreal",
+     "K'Sante",
      "Neeko",
      "Lillia",
-     "Lulu",
      "Sett"
     ],
     "6": [
      "Neeko",
      "Lillia",
      "Viego",
-     "Syndra",
-     "Kennen",
+     "Kayn",
+     "Ezreal",
      "K'Sante"
+    ],
+    "7": [
+     "Neeko",
+     "Lillia",
+     "Viego",
+     "Kayn",
+     "Ezreal",
+     "K'Sante",
+     "Ahri"
+    ],
+    "8": [
+     "Neeko",
+     "Leona",
+     "Viego",
+     "Kayn",
+     "Ezreal",
+     "K'Sante",
+     "Ahri",
+     "Alune"
+    ],
+    "9": [
+     "Garen",
+     "Dr. Mundo",
+     "Leona",
+     "K'Sante",
+     "Rell",
+     "Nidalee",
+     "Ahri",
+     "Alune",
+     "Twisted Fate"
     ]
    },
    "plan": [
@@ -3736,7 +5353,16 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Bản cuối trận khi đã ra Nidalee, cần cấp 9.",
-   "m": 4.59
+   "m": 4.59,
+   "mk": {
+    "7": [
+     [
+      "Alune",
+      "Để đủ 4 tướng Heartsteel hoặc Phi Thường trên sân: Neeko, Kayn, Ezreal và K'Sante.",
+      8
+     ]
+    ]
+   }
   },
   {
    "id": "bard",
@@ -3807,16 +5433,53 @@
     "4": [
      "Ziggs",
      "Yunara",
-     "Jax",
+     "Annie",
      "Elise"
     ],
-    "6": [
-     "Ziggs",
-     "Jax",
+    "5": [
+     "Galio",
      "Bard",
+     "Ziggs",
+     "Elise",
+     "Jax"
+    ],
+    "6": [
      "Galio",
      "Swain",
-     "Amumu"
+     "Ziggs",
+     "Amumu",
+     "Jax",
+     "Bard"
+    ],
+    "7": [
+     "Galio",
+     "Swain",
+     "K'Sante",
+     "Amumu",
+     "Jax",
+     "Bard",
+     "Mel"
+    ],
+    "8": [
+     "Galio",
+     "Swain",
+     "K'Sante",
+     "Amumu",
+     "Jax",
+     "Bard",
+     "Mel",
+     "Yunara"
+    ],
+    "9": [
+     "Galio",
+     "Swain",
+     "K'Sante",
+     "Amumu",
+     "Jax",
+     "Bard",
+     "Mel",
+     "Yunara",
+     "Vi"
     ]
    },
    "plan": [
@@ -3843,7 +5506,14 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Hợp khi ra sớm nhiều Bard và có đồ phép.",
-   "m": 4.62
+   "m": 4.53,
+   "mk": {},
+   "tk": [
+    4.53,
+    11.19,
+    49.74,
+    "Ít"
+   ]
   },
   {
    "id": "renata",
@@ -3917,13 +5587,50 @@
      "Illaoi",
      "Taric"
     ],
-    "6": [
+    "5": [
      "Renekton",
      "Renata Glasc",
      "Illaoi",
      "Taric",
-     "Galio",
+     "Katarina"
+    ],
+    "6": [
+     "Illaoi",
+     "Katarina",
+     "Taric",
+     "Renekton",
+     "Renata Glasc",
      "Syndra"
+    ],
+    "7": [
+     "Illaoi",
+     "Thresh",
+     "Galio",
+     "Taric",
+     "Renekton",
+     "Renata Glasc",
+     "Syndra"
+    ],
+    "8": [
+     "Illaoi",
+     "Thresh",
+     "Galio",
+     "Taric",
+     "Renekton",
+     "Renata Glasc",
+     "Syndra",
+     "Braum"
+    ],
+    "9": [
+     "Illaoi",
+     "Thresh",
+     "Galio",
+     "Taric",
+     "Renekton",
+     "Renata Glasc",
+     "Syndra",
+     "Braum",
+     "Lucian"
     ]
    },
    "plan": [
@@ -3950,7 +5657,29 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Đội toàn tướng 2 vàng, dễ có 3 sao.",
-   "m": 4.63
+   "m": 5.27,
+   "mk": {
+    "5": [
+     [
+      "Thresh",
+      "Giữ tộc Cổ Điển đang kích để mê hoặc địch đủ 275 giây. Đang có Renata Glasc và Katarina.",
+      7
+     ]
+    ],
+    "6": [
+     [
+      "Thresh",
+      "Giữ tộc Cổ Điển đang kích để mê hoặc địch đủ 275 giây. Đang có Katarina và Renata Glasc.",
+      7
+     ]
+    ]
+   },
+   "tk": [
+    5.27,
+    8.74,
+    37.15,
+    "Ít"
+   ]
   },
   {
    "id": "rockvayne",
@@ -4036,15 +5765,52 @@
      "Olaf",
      "Varus",
      "Camille",
-     "Gnar"
+     "Ezreal"
+    ],
+    "5": [
+     "Olaf",
+     "Varus",
+     "Camille",
+     "Gnar",
+     "Viego"
     ],
     "6": [
+     "Swain",
+     "Olaf",
+     "Camille",
+     "Varus",
+     "Viego",
+     "Gnar"
+    ],
+    "7": [
      "Olaf",
      "Varus",
      "Camille",
      "Gnar",
      "Swain",
-     "Draven"
+     "Draven",
+     "Viego"
+    ],
+    "8": [
+     "Yorick",
+     "Viego",
+     "Vayne",
+     "Varus",
+     "Draven",
+     "Yuumi",
+     "Camille",
+     "Olaf"
+    ],
+    "9": [
+     "Yorick",
+     "Swain",
+     "Olaf",
+     "Pyke",
+     "Locke",
+     "Camille",
+     "Vayne",
+     "Varus",
+     "Twisted Fate"
     ]
    },
    "plan": [
@@ -4071,7 +5837,21 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Hợp khi có Ấn Rock hoặc nhiều tướng Rock đầu trận.",
-   "m": 4.71
+   "m": 4.71,
+   "mk": {
+    "7": [
+     [
+      "Pyke",
+      "Kết thúc một trận khi có từ 85 vàng, rồi mới tiêu để lên cấp 8.",
+      8
+     ],
+     [
+      "Vayne",
+      "Đủ tổng 5 sao: Olaf 2 sao, Varus 2 sao, Camille 2 sao, Gnar 2 sao, Swain 2 sao và Draven 2 sao.",
+      8
+     ]
+    ]
+   }
   },
   {
    "id": "annie",
@@ -4149,16 +5929,53 @@
     "4": [
      "Annie",
      "Elise",
-     "Lux",
+     "Ziggs",
      "Yunara"
     ],
-    "6": [
+    "5": [
      "Annie",
      "Elise",
      "Lux",
      "Yunara",
+     "Ziggs"
+    ],
+    "6": [
+     "Lux",
+     "Ziggs",
      "Tibbers",
-     "Briar"
+     "Yunara",
+     "Elise",
+     "Annie"
+    ],
+    "7": [
+     "Ziggs",
+     "Ekko",
+     "Tibbers",
+     "Lux",
+     "Elise",
+     "Annie",
+     "Yunara"
+    ],
+    "8": [
+     "Tibbers",
+     "Shyvana",
+     "K'Sante",
+     "Elise",
+     "Gwen",
+     "Annie",
+     "Aurora",
+     "Lux"
+    ],
+    "9": [
+     "Tibbers",
+     "Shyvana",
+     "K'Sante",
+     "Elise",
+     "Gwen",
+     "Annie",
+     "Aurora",
+     "Lux",
+     "Ekko"
     ]
    },
    "plan": [
@@ -4185,7 +6002,41 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Chỉ chơi khi nhận lõi Tibbers! I Can't See the Stage.",
-   "m": 4.72
+   "m": 4.61,
+   "mk": {
+    "5": [
+     [
+      "Tibbers",
+      "Nâng Annie lên 2 sao và đưa 1 món đồ.",
+      6
+     ],
+     [
+      "Gwen",
+      "Giữ tộc Ionic Spark đang kích để người hâm mộ reo hò đủ 250 lần. Đang có Annie, Elise, Lux và Yunara.",
+      8
+     ]
+    ],
+    "6": [
+     [
+      "Gwen",
+      "Giữ tộc Ionic Spark đang kích để người hâm mộ reo hò đủ 250 lần. Đang có Lux, Tibbers, Yunara, Elise và Annie.",
+      8
+     ]
+    ],
+    "7": [
+     [
+      "Gwen",
+      "Giữ tộc Ionic Spark đang kích để người hâm mộ reo hò đủ 250 lần. Đang có Tibbers, Lux, Elise, Annie và Yunara.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.61,
+    4.9,
+    48.5,
+    "Ít"
+   ]
   },
   {
    "id": "senna",
@@ -4262,17 +6113,54 @@
    "lv": {
     "4": [
      "Kennen",
-     "Qiyana",
      "Kayn",
-     "Lucian"
+     "Nasus",
+     "Katarina"
+    ],
+    "5": [
+     "Kennen",
+     "Senna",
+     "Nasus",
+     "Lucian",
+     "Qiyana"
     ],
     "6": [
      "Kennen",
-     "Qiyana",
+     "Neeko",
      "Senna",
      "Ekko",
-     "Amumu",
+     "Lillia",
      "Lucian"
+    ],
+    "7": [
+     "Kennen",
+     "Neeko",
+     "Senna",
+     "Ekko",
+     "Lillia",
+     "Lucian",
+     "Amumu"
+    ],
+    "8": [
+     "Amumu",
+     "Kennen",
+     "Ekko",
+     "Akali (True Damage)",
+     "Yasuo",
+     "Yone",
+     "Senna",
+     "Xayah"
+    ],
+    "9": [
+     "Amumu",
+     "Kennen",
+     "Ekko",
+     "Akali (True Damage)",
+     "Yasuo",
+     "Yone",
+     "Senna",
+     "Xayah",
+     "Neeko"
     ]
    },
    "plan": [
@@ -4299,7 +6187,41 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Tích bling True Damage để mở Akali.",
-   "m": 4.75
+   "m": 4.75,
+   "mk": {
+    "5": [
+     [
+      "Akali (True Damage)",
+      "Giữ tộc True Damage đang kích để kiếm đủ 320 bling. Đang có Kennen, Senna và Qiyana.",
+      8
+     ]
+    ],
+    "6": [
+     [
+      "Akali (True Damage)",
+      "Giữ tộc True Damage đang kích để kiếm đủ 320 bling. Đang có Kennen, Senna và Ekko.",
+      8
+     ]
+    ],
+    "7": [
+     [
+      "Akali (True Damage)",
+      "Giữ tộc True Damage đang kích để kiếm đủ 320 bling. Đang có Kennen, Senna và Ekko.",
+      8
+     ],
+     [
+      "Yasuo",
+      "Đủ tổng 6 sao: Kennen 2 sao, Senna 2 sao và Ekko 2 sao.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.75,
+    12.21,
+    44.95,
+    "Vừa"
+   ]
   },
   {
    "id": "lucian",
@@ -4371,7 +6293,14 @@
      "Lucian",
      "Ezreal",
      "Ziggs",
-     "Elise"
+     "Annie"
+    ],
+    "5": [
+     "Lucian",
+     "Ezreal",
+     "Ziggs",
+     "Galio",
+     "Kobuko"
     ],
     "6": [
      "Lucian",
@@ -4380,6 +6309,36 @@
      "Galio",
      "Bard",
      "Swain"
+    ],
+    "7": [
+     "Galio",
+     "Swain",
+     "Lucian",
+     "Bard",
+     "Ezreal",
+     "Tristana",
+     "Ziggs"
+    ],
+    "8": [
+     "Galio",
+     "Swain",
+     "Lucian",
+     "Bard",
+     "Ezreal",
+     "Tristana",
+     "Ziggs",
+     "Kobuko"
+    ],
+    "9": [
+     "Galio",
+     "Swain",
+     "Lucian",
+     "Bard",
+     "Ezreal",
+     "Tristana",
+     "Ziggs",
+     "Elise",
+     "Kobuko"
     ]
    },
    "plan": [
@@ -4406,7 +6365,29 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Ra sớm nhiều Lucian và Galio thì chơi.",
-   "m": 4.76
+   "m": 4.83,
+   "mk": {
+    "4": [
+     [
+      "Kobuko",
+      "Nâng Ziggs lên 2 sao và đưa 1 món đồ.",
+      5
+     ]
+    ],
+    "5": [
+     [
+      "Tristana",
+      "Giữ tộc Hyperpop đang kích và hạ 5 địch. Đang có Ziggs và Kobuko.",
+      6
+     ]
+    ]
+   },
+   "tk": [
+    4.83,
+    11.61,
+    43.08,
+    "Ít"
+   ]
   },
   {
    "id": "yasuo",
@@ -4476,17 +6457,54 @@
    "lv": {
     "4": [
      "Kayn",
-     "Katarina",
+     "Ezreal",
      "Camille",
      "Sett"
     ],
+    "5": [
+     "Kayn",
+     "Ezreal",
+     "Camille",
+     "Sett",
+     "Neeko"
+    ],
     "6": [
      "Kayn",
-     "Katarina",
+     "Ezreal",
      "Camille",
-     "Viego",
-     "Briar",
+     "Lillia",
+     "Neeko",
      "K'Sante"
+    ],
+    "7": [
+     "Garen",
+     "Leona",
+     "K'Sante",
+     "Yone",
+     "Viego",
+     "Kayn",
+     "Camille"
+    ],
+    "8": [
+     "Garen",
+     "Leona",
+     "K'Sante",
+     "Yasuo",
+     "Yone",
+     "Viego",
+     "Kayn",
+     "Ahri"
+    ],
+    "9": [
+     "Garen",
+     "Leona",
+     "K'Sante",
+     "Yasuo",
+     "Yone",
+     "Viego",
+     "Kayn",
+     "Ahri",
+     "Dr. Mundo"
     ]
    },
    "plan": [
@@ -4513,7 +6531,22 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Bản thay thế khi không ra đủ 6 Đồ Tể.",
-   "m": 4.82
+   "m": 4.89,
+   "mk": {
+    "7": [
+     [
+      "Yasuo",
+      "Đủ tổng 6 sao: Yone 1 sao, Viego 2 sao, Kayn 2 sao và Camille 2 sao.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    4.89,
+    5.66,
+    43.02,
+    "Ít"
+   ]
   },
   {
    "id": "zeri",
@@ -4601,13 +6634,50 @@
      "Gragas",
      "Yunara"
     ],
-    "6": [
+    "5": [
      "Jax",
      "Lillia",
      "Gragas",
+     "Yunara",
+     "Bard"
+    ],
+    "6": [
+     "Galio",
+     "Gragas",
+     "Bard",
+     "Lillia",
+     "Yunara",
+     "Jax"
+    ],
+    "7": [
+     "Leona",
+     "Galio",
+     "Gragas",
+     "Jax",
+     "Bard",
+     "K'Sante",
+     "Lillia"
+    ],
+    "8": [
+     "Gragas",
+     "Leona",
      "Bard",
      "Galio",
-     "K'Sante"
+     "Nunu & Willump",
+     "Jax",
+     "Zeri",
+     "Vi"
+    ],
+    "9": [
+     "Dr. Mundo",
+     "Leona",
+     "Galio",
+     "Gragas",
+     "Nunu & Willump",
+     "Vi",
+     "Jax",
+     "Zeri",
+     "Bard"
     ]
    },
    "plan": [
@@ -4634,7 +6704,14 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Cần lên cấp 9 để tìm đủ tướng 5 vàng.",
-   "m": 4.84
+   "m": 5.32,
+   "mk": {},
+   "tk": [
+    5.32,
+    9.55,
+    33.46,
+    "Vừa"
+   ]
   },
   {
    "id": "rakan",
@@ -4727,15 +6804,52 @@
      "Olaf",
      "Taric",
      "Gnar",
-     "Gragas"
+     "Karthus"
+    ],
+    "5": [
+     "Olaf",
+     "Taric",
+     "Gnar",
+     "Ziggs",
+     "Karthus"
     ],
     "6": [
      "Olaf",
      "Taric",
      "Gnar",
-     "Gragas",
+     "Karthus",
      "Braum",
      "Draven"
+    ],
+    "7": [
+     "Olaf",
+     "Taric",
+     "Gnar",
+     "Graves",
+     "Braum",
+     "Draven",
+     "Yorick"
+    ],
+    "8": [
+     "Yorick",
+     "Pyke",
+     "Zac",
+     "Graves",
+     "Gnar",
+     "Taric",
+     "Olaf",
+     "Vayne"
+    ],
+    "9": [
+     "Yorick",
+     "Pyke",
+     "Zac",
+     "Graves",
+     "Gnar",
+     "Taric",
+     "Olaf",
+     "Vayne",
+     "Twisted Fate"
     ]
    },
    "plan": [
@@ -4762,7 +6876,33 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Bản cuối trận của đội Vayne khi đã mở được Rakan.",
-   "m": 4.85
+   "m": 4.85,
+   "mk": {
+    "7": [
+     [
+      "Zac",
+      "Để đủ 5 tướng Beach Pop hoặc Dũng Sĩ trên sân: Olaf, Taric, Graves, Braum và Yorick.",
+      8
+     ],
+     [
+      "Pyke",
+      "Kết thúc một trận khi có từ 85 vàng, rồi mới tiêu để lên cấp 8.",
+      8
+     ],
+     [
+      "Vayne",
+      "Đủ tổng 5 sao: Olaf 2 sao, Gnar 2 sao và Draven 2 sao.",
+      8
+     ]
+    ],
+    "8": [
+     [
+      "Rakan",
+      "Thắng 4 trận liên tiếp.",
+      9
+     ]
+    ]
+   }
   },
   {
    "id": "gravesnd",
@@ -4839,17 +6979,54 @@
    "lv": {
     "4": [
      "Qiyana",
+     "Kennen",
+     "Lillia",
+     "Neeko"
+    ],
+    "5": [
+     "Qiyana",
      "Samira",
      "Kennen",
-     "Lillia"
+     "Lillia",
+     "Kai'Sa"
     ],
     "6": [
      "Qiyana",
      "Samira",
      "Kennen",
      "Lillia",
-     "Evelynn",
+     "Kai'Sa",
      "Ekko"
+    ],
+    "7": [
+     "Qiyana",
+     "Samira",
+     "Kennen",
+     "Lillia",
+     "Kai'Sa",
+     "Ekko",
+     "Graves"
+    ],
+    "8": [
+     "Leona",
+     "Ekko",
+     "Graves",
+     "Pyke",
+     "Qiyana",
+     "Evelynn",
+     "Aurora",
+     "Samira"
+    ],
+    "9": [
+     "Leona",
+     "Ekko",
+     "Graves",
+     "Pyke",
+     "Qiyana",
+     "Evelynn",
+     "Aurora",
+     "Samira",
+     "Kennen"
     ]
    },
    "plan": [
@@ -4876,7 +7053,36 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Hợp khi có Ấn Ngoại Đạo.",
-   "m": 4.96
+   "m": 5.03,
+   "mk": {
+    "4": [
+     [
+      "Samira",
+      "Đưa 2 món đồ cho Qiyana.",
+      5
+     ]
+    ],
+    "5": [
+     [
+      "Evelynn",
+      "Để đủ 3 tướng K/DA hoặc Ngoại Đạo trên sân: Qiyana, Samira và Lillia.",
+      6
+     ]
+    ],
+    "7": [
+     [
+      "Pyke",
+      "Kết thúc một trận khi có từ 85 vàng, rồi mới tiêu để lên cấp 8.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    5.03,
+    9.28,
+    39.56,
+    "Ít"
+   ]
   },
   {
    "id": "xayahjazz",
@@ -4964,6 +7170,13 @@
      "Elise",
      "Illaoi"
     ],
+    "5": [
+     "Galio",
+     "Illaoi",
+     "Lucian",
+     "Elise",
+     "Ezreal"
+    ],
     "6": [
      "Lucian",
      "Ezreal",
@@ -4971,6 +7184,36 @@
      "Bard",
      "Illaoi",
      "Braum"
+    ],
+    "7": [
+     "Braum",
+     "Illaoi",
+     "Lucian",
+     "Bard",
+     "Ezreal",
+     "Galio",
+     "Xayah"
+    ],
+    "8": [
+     "Braum",
+     "Illaoi",
+     "Lucian",
+     "Bard",
+     "Yuumi",
+     "Galio",
+     "Xayah",
+     "Wukong"
+    ],
+    "9": [
+     "Wukong",
+     "Galio",
+     "Illaoi",
+     "Rell",
+     "Yone",
+     "Xayah",
+     "Yuumi",
+     "Lucian",
+     "Briar"
     ]
    },
    "plan": [
@@ -4997,7 +7240,29 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Chơi khi ra Xayah sớm mà không có đủ tướng Cổ Phong.",
-   "m": 4.97
+   "m": 5.01,
+   "mk": {
+    "7": [
+     [
+      "Wukong",
+      "Để Xayah trên sân tới khi đội gây đủ 25.000 sát thương.",
+      8
+     ]
+    ],
+    "9": [
+     [
+      "Smeech",
+      "Kích cùng lúc 9 tộc hệ: Cổ Phong, Jazz, Hát Chính, Illbeats, R&B, Heartsteel, Đồ Tể, Hitmaker, Encore.",
+      0
+     ]
+    ]
+   },
+   "tk": [
+    5.01,
+    7.98,
+    39.77,
+    "Ít"
+   ]
   },
   {
    "id": "gravesbp",
@@ -5083,15 +7348,52 @@
      "Taric",
      "Zoe",
      "Renekton",
+     "Annie"
+    ],
+    "5": [
+     "Annie",
+     "Renekton",
+     "Zoe",
+     "Taric",
      "Illaoi"
     ],
     "6": [
      "Taric",
      "Zoe",
      "Renekton",
-     "Illaoi",
+     "Annie",
      "Syndra",
      "Ashe"
+    ],
+    "7": [
+     "Taric",
+     "Zoe",
+     "Renekton",
+     "Annie",
+     "Syndra",
+     "Ashe",
+     "Graves"
+    ],
+    "8": [
+     "Taric",
+     "Zoe",
+     "Renekton",
+     "Annie",
+     "Yunara",
+     "Ashe",
+     "Graves",
+     "Aurora"
+    ],
+    "9": [
+     "Zac",
+     "Renekton",
+     "Taric",
+     "Swain",
+     "Graves",
+     "Taliyah",
+     "Syndra",
+     "Ashe",
+     "Zoe"
     ]
    },
    "plan": [
@@ -5118,7 +7420,42 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Chỉ nên theo khi có Ấn Beach Pop để đủ 7.",
-   "m": 5
+   "m": 5,
+   "mk": {
+    "4": [
+     [
+      "Ashe",
+      "Đưa 2 món đồ cho Renekton.",
+      5
+     ]
+    ],
+    "5": [
+     [
+      "Taliyah",
+      "Mỗi vòng đặt một tướng có mức giá khác nhau vào ô Beach Pop đầu trận. Đang có Renekton, Zoe và Taric.",
+      8
+     ]
+    ],
+    "6": [
+     [
+      "Taliyah",
+      "Mỗi vòng đặt một tướng có mức giá khác nhau vào ô Beach Pop đầu trận. Đang có Taric, Zoe, Renekton, Syndra và Ashe.",
+      8
+     ]
+    ],
+    "7": [
+     [
+      "Zac",
+      "Để đủ 5 tướng Beach Pop hoặc Dũng Sĩ trên sân: Taric, Zoe, Renekton, Annie và Syndra.",
+      8
+     ],
+     [
+      "Taliyah",
+      "Mỗi vòng đặt một tướng có mức giá khác nhau vào ô Beach Pop đầu trận. Đang có Taric, Zoe, Renekton, Syndra, Ashe và Graves.",
+      8
+     ]
+    ]
+   }
   },
   {
    "id": "neeko",
@@ -5199,13 +7536,50 @@
      "Gragas",
      "Lux"
     ],
+    "5": [
+     "Neeko",
+     "Lillia",
+     "Gragas",
+     "Lux",
+     "Ekko"
+    ],
     "6": [
+     "Gragas",
+     "Lillia",
+     "Ekko",
+     "Evelynn",
+     "Neeko",
+     "Seraphine"
+    ],
+    "7": [
      "Neeko",
      "Lillia",
      "Gragas",
      "Seraphine",
      "Evelynn",
-     "Ekko"
+     "Ekko",
+     "Ezreal"
+    ],
+    "8": [
+     "Gragas",
+     "Lillia",
+     "Ekko",
+     "Leona",
+     "Evelynn",
+     "Neeko",
+     "Seraphine",
+     "Kai'Sa"
+    ],
+    "9": [
+     "Gragas",
+     "Lillia",
+     "Ekko",
+     "Leona",
+     "Evelynn",
+     "Neeko",
+     "Seraphine",
+     "Kai'Sa",
+     "Ezreal"
     ]
    },
    "plan": [
@@ -5232,7 +7606,29 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Đổi cửa hàng 4 lần trước vòng đi chợ 2-4 để có Seraphine.",
-   "m": 5.01
+   "m": 4.93,
+   "mk": {
+    "4": [
+     [
+      "Seraphine",
+      "Đổi cửa hàng 4 lần trước vòng đi chợ 2-4.",
+      5
+     ]
+    ],
+    "5": [
+     [
+      "Evelynn",
+      "Để đủ 3 tướng K/DA hoặc Ngoại Đạo trên sân: Neeko, Lillia và Gragas.",
+      6
+     ]
+    ]
+   },
+   "tk": [
+    4.93,
+    11.99,
+    42.03,
+    "Ít"
+   ]
   },
   {
    "id": "karthus",
@@ -5302,17 +7698,54 @@
    "lv": {
     "4": [
      "Olaf",
-     "Taric",
+     "Gnar",
      "Karthus",
      "Annie"
     ],
-    "6": [
-     "Olaf",
-     "Taric",
-     "Karthus",
+    "5": [
      "Annie",
+     "Taric",
+     "Gnar",
+     "Olaf",
+     "Karthus"
+    ],
+    "6": [
+     "Annie",
+     "Taric",
+     "Gnar",
+     "Olaf",
+     "Karthus",
+     "Braum"
+    ],
+    "7": [
+     "Annie",
+     "Yorick",
+     "Taric",
      "Braum",
+     "Olaf",
+     "Karthus",
      "Gragas"
+    ],
+    "8": [
+     "Annie",
+     "Yorick",
+     "Zac",
+     "Taric",
+     "Braum",
+     "Olaf",
+     "Karthus",
+     "Zoe"
+    ],
+    "9": [
+     "Annie",
+     "Yorick",
+     "Zac",
+     "Taric",
+     "Braum",
+     "Olaf",
+     "Karthus",
+     "Zoe",
+     "Mel"
     ]
    },
    "plan": [
@@ -5339,7 +7772,22 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Chơi khi ra nhiều Karthus và đồ phép.",
-   "m": 5.06
+   "m": 5.04,
+   "mk": {
+    "7": [
+     [
+      "Zac",
+      "Để đủ 5 tướng Beach Pop hoặc Dũng Sĩ trên sân: Annie, Yorick, Taric, Braum và Olaf.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    5.04,
+    6.79,
+    40.4,
+    "Ít"
+   ]
   },
   {
    "id": "ezreal",
@@ -5418,15 +7866,52 @@
      "Ezreal",
      "Lucian",
      "Sett",
-     "Varus"
+     "Kayn"
+    ],
+    "5": [
+     "Ezreal",
+     "Lucian",
+     "Sett",
+     "K'Sante",
+     "Galio"
     ],
     "6": [
      "Ezreal",
      "Lucian",
      "Sett",
-     "Varus",
+     "K'Sante",
      "Nasus",
      "Galio"
+    ],
+    "7": [
+     "Ezreal",
+     "Lucian",
+     "Sett",
+     "K'Sante",
+     "Nasus",
+     "Galio",
+     "Jhin"
+    ],
+    "8": [
+     "Nasus",
+     "K'Sante",
+     "Galio",
+     "Sett",
+     "Ezreal",
+     "Lucian",
+     "Yuumi",
+     "Jhin"
+    ],
+    "9": [
+     "Nasus",
+     "K'Sante",
+     "Galio",
+     "Sett",
+     "Ezreal",
+     "Lucian",
+     "Yuumi",
+     "Jhin",
+     "Illaoi"
     ]
    },
    "plan": [
@@ -5453,7 +7938,14 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Chỉ theo khi ra rất nhiều Ezreal và Lucian.",
-   "m": 5.1
+   "m": 5.08,
+   "mk": {},
+   "tk": [
+    5.08,
+    4.74,
+    39.61,
+    "Ít"
+   ]
   },
   {
    "id": "yunara",
@@ -5534,13 +8026,50 @@
      "Annie",
      "Ziggs"
     ],
-    "6": [
+    "5": [
      "Yunara",
      "Elise",
      "Annie",
      "Ziggs",
+     "Sett"
+    ],
+    "6": [
+     "Ekko",
+     "Ziggs",
+     "Annie",
+     "Elise",
+     "Yunara",
+     "Lux"
+    ],
+    "7": [
+     "Ekko",
+     "Ziggs",
+     "Annie",
+     "Elise",
+     "Yunara",
      "Lux",
-     "Briar"
+     "Shyvana"
+    ],
+    "8": [
+     "Annie",
+     "Elise",
+     "Shyvana",
+     "Tibbers",
+     "Jax",
+     "Gwen",
+     "Yunara",
+     "Aurora"
+    ],
+    "9": [
+     "Annie",
+     "Elise",
+     "Shyvana",
+     "Tibbers",
+     "Jax",
+     "Gwen",
+     "Yunara",
+     "Aurora",
+     "Vi"
     ]
    },
    "plan": [
@@ -5563,7 +8092,35 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Roll sớm ở cấp 5. Có 3 sao rồi thì đổi dần sang Jinx.",
-   "m": 5.2
+   "m": 5.2,
+   "mk": {
+    "5": [
+     [
+      "Tibbers",
+      "Nâng Annie lên 2 sao và đưa 1 món đồ.",
+      6
+     ],
+     [
+      "Gwen",
+      "Giữ tộc Ionic Spark đang kích để người hâm mộ reo hò đủ 250 lần. Đang có Yunara, Elise và Annie.",
+      8
+     ]
+    ],
+    "6": [
+     [
+      "Gwen",
+      "Giữ tộc Ionic Spark đang kích để người hâm mộ reo hò đủ 250 lần. Đang có Annie, Elise, Yunara và Lux.",
+      8
+     ]
+    ],
+    "7": [
+     [
+      "Gwen",
+      "Giữ tộc Ionic Spark đang kích để người hâm mộ reo hò đủ 250 lần. Đang có Annie, Elise, Yunara, Lux và Shyvana.",
+      8
+     ]
+    ]
+   }
   },
   {
    "id": "kata",
@@ -5644,13 +8201,50 @@
      "Sett",
      "Elise"
     ],
+    "5": [
+     "Kayn",
+     "Katarina",
+     "Sett",
+     "Elise",
+     "Ezreal"
+    ],
     "6": [
      "Kayn",
      "Katarina",
      "Sett",
      "Elise",
-     "Camille",
+     "K'Sante",
      "Nasus"
+    ],
+    "7": [
+     "Sett",
+     "Nasus",
+     "K'Sante",
+     "Elise",
+     "Kayn",
+     "Katarina",
+     "Camille"
+    ],
+    "8": [
+     "Sett",
+     "Nasus",
+     "K'Sante",
+     "Elise",
+     "Kayn",
+     "Katarina",
+     "Briar",
+     "Camille"
+    ],
+    "9": [
+     "Sett",
+     "Nasus",
+     "K'Sante",
+     "Elise",
+     "Kayn",
+     "Katarina",
+     "Briar",
+     "Camille",
+     "Yunara"
     ]
    },
    "plan": [
@@ -5673,7 +8267,8 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Đội tướng 1 vàng, mạnh đầu trận, yếu dần về cuối.",
-   "m": 5.3
+   "m": 5.3,
+   "mk": {}
   },
   {
    "id": "mel",
@@ -5749,18 +8344,55 @@
    ],
    "lv": {
     "4": [
-     "Zoe",
+     "Yunara",
      "Ziggs",
      "Annie",
      "Elise"
     ],
-    "6": [
-     "Zoe",
+    "5": [
      "Ziggs",
+     "Yunara",
      "Annie",
-     "Karthus",
+     "Zoe",
+     "Elise"
+    ],
+    "6": [
+     "Ziggs",
+     "Yunara",
+     "Annie",
+     "Zoe",
+     "Elise",
+     "Swain"
+    ],
+    "7": [
+     "Ziggs",
+     "Yunara",
+     "Annie",
+     "Zoe",
+     "Elise",
      "Swain",
-     "Galio"
+     "Mel"
+    ],
+    "8": [
+     "Rell",
+     "Swain",
+     "Galio",
+     "Annie",
+     "Mel",
+     "Karthus",
+     "Zoe",
+     "Ziggs"
+    ],
+    "9": [
+     "Rell",
+     "Swain",
+     "Galio",
+     "Annie",
+     "Mel",
+     "Karthus",
+     "Zoe",
+     "Vladimir",
+     "Lucian"
     ]
    },
    "plan": [
@@ -5787,7 +8419,22 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Yếu ở bản này, chỉ chơi khi có Ấn Pháp Sư.",
-   "m": 5.6
+   "m": 5.52,
+   "mk": {
+    "8": [
+     [
+      "Vladimir",
+      "Một trận chỉ để 1 tướng ở hai hàng trước, còn lại xếp hai hàng sau.",
+      9
+     ]
+    ]
+   },
+   "tk": [
+    5.52,
+    3.76,
+    29.41,
+    "Ít"
+   ]
   },
   {
    "id": "akali",
@@ -5861,13 +8508,50 @@
      "Gragas",
      "Kennen"
     ],
-    "6": [
+    "5": [
      "Neeko",
      "Lillia",
      "Gragas",
      "Kennen",
-     "Evelynn",
+     "Ekko"
+    ],
+    "6": [
+     "Ekko",
+     "Kennen",
+     "Gragas",
+     "Lillia",
+     "Neeko",
      "Kai'Sa"
+    ],
+    "7": [
+     "Leona",
+     "Gragas",
+     "Lillia",
+     "Evelynn",
+     "Kai'Sa",
+     "Neeko",
+     "Ahri"
+    ],
+    "8": [
+     "Leona",
+     "Gragas",
+     "Lillia",
+     "Akali (K/DA)",
+     "Evelynn",
+     "Kai'Sa",
+     "Neeko",
+     "Ekko"
+    ],
+    "9": [
+     "Leona",
+     "Gragas",
+     "Lillia",
+     "Akali (K/DA)",
+     "Evelynn",
+     "Kai'Sa",
+     "Neeko",
+     "Ekko",
+     "Ezreal"
     ]
    },
    "plan": [
@@ -5894,7 +8578,29 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Yếu ở bản này, chỉ chơi khi có Ấn K/DA hoặc nhiệm vụ K/DA.",
-   "m": 5.7
+   "m": 5.82,
+   "mk": {
+    "5": [
+     [
+      "Evelynn",
+      "Để đủ 3 tướng K/DA hoặc Ngoại Đạo trên sân: Neeko, Lillia và Gragas.",
+      6
+     ]
+    ],
+    "7": [
+     [
+      "Akali (K/DA)",
+      "Đủ tổng 12 sao: Leona 1 sao, Gragas 2 sao, Lillia 2 sao, Evelynn 2 sao, Kai'Sa 2 sao, Neeko 2 sao và Ahri 1 sao.",
+      8
+     ]
+    ]
+   },
+   "tk": [
+    5.82,
+    3.42,
+    23.83,
+    "Ít"
+   ]
   }
  ]
 }
