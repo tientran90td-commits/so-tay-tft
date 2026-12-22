@@ -1,0 +1,832 @@
+{
+ "patch": "19.2",
+ "day": "22/12/2026",
+ "comps": [
+  {
+   "id": "ashe",
+   "name": "Ashe Dũng Sĩ",
+   "tier": "S",
+   "style": "Roll cấp 6",
+   "main": "Ashe",
+   "units": [
+    [
+     "Zac",
+     2,
+     0,
+     3,
+     ""
+    ],
+    [
+     "Annie",
+     3,
+     0,
+     2,
+     "GP,SV,CG"
+    ],
+    [
+     "Taric",
+     3,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Yorick",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Ashe",
+     3,
+     3,
+     6,
+     "IE,LW,DB"
+    ],
+    [
+     "Lulu",
+     3,
+     3,
+     5,
+     "SH,AA,BB"
+    ],
+    [
+     "Ziggs",
+     2,
+     3,
+     4,
+     ""
+    ],
+    [
+     "Syndra",
+     2,
+     3,
+     3,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Annie",
+     "Taric",
+     "Ziggs",
+     "Zoe"
+    ],
+    "6": [
+     "Annie",
+     "Taric",
+     "Ziggs",
+     "Lulu",
+     "Ashe",
+     "Syndra"
+    ],
+    "7": [
+     "Annie",
+     "Taric",
+     "Ziggs",
+     "Lulu",
+     "Ashe",
+     "Syndra",
+     "Zac"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-1",
+     "Mua Annie, Taric, Ziggs. Giữ vàng lấy lãi."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6."
+    ],
+    [
+     "Từ 3-2",
+     "Tích lên 50 vàng, chỉ roll phần dư trên 50 để tìm Ashe, Annie, Lulu 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên 7 rồi 8, thêm Zac và Yorick cho đủ 4 Dũng Sĩ."
+    ]
+   ],
+   "aug": [
+    "Lõi cho thêm mảnh đồ (Big Grab Bag)",
+    "Lõi giảm giá hoặc thêm lượt roll",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Chơi khi có sớm nhiều Annie và Taric, có Găng và Kiếm. Ashe, Lulu, Syndra và Zac cần mở khóa."
+  },
+  {
+   "id": "qiyana",
+   "name": "Qiyana Ngoại Đạo",
+   "tier": "S",
+   "style": "Roll cấp 6 rồi 7",
+   "main": "Qiyana",
+   "units": [
+    [
+     "Gragas",
+     3,
+     0,
+     3,
+     "EV,IS,SC"
+    ],
+    [
+     "Lillia",
+     3,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Kennen",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Ekko",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Qiyana",
+     3,
+     1,
+     5,
+     "HJ,HJ,EN"
+    ],
+    [
+     "Graves",
+     2,
+     1,
+     6,
+     ""
+    ],
+    [
+     "Evelynn",
+     3,
+     2,
+     6,
+     "NT,RD,SF"
+    ],
+    [
+     "Aurora",
+     2,
+     3,
+     5,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Lillia",
+     "Kennen",
+     "Gragas",
+     "Qiyana"
+    ],
+    "6": [
+     "Lillia",
+     "Kennen",
+     "Gragas",
+     "Qiyana",
+     "Ekko",
+     "Evelynn"
+    ],
+    "7": [
+     "Lillia",
+     "Kennen",
+     "Gragas",
+     "Qiyana",
+     "Ekko",
+     "Evelynn",
+     "Graves"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-1",
+     "Mua Qiyana, Gragas, Lillia, Kennen."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, tích 50 vàng."
+    ],
+    [
+     "Từ 3-2",
+     "Roll phần dư trên 50 tìm Qiyana 3 sao. Đừng lên 7 quá sớm."
+    ],
+    [
+     "Qiyana 3 sao",
+     "Lên cấp 7, roll tìm Evelynn 3 sao."
+    ],
+    [
+     "Sau đó",
+     "Lên 8, thêm Graves và Aurora cho đủ 4 Ngoại Đạo."
+    ]
+   ],
+   "aug": [
+    "High Rolling (Vàng): Ngoại Đạo hạ địch có thể rơi đồ",
+    "Renegade Circlet hoặc Renegade Crown (Kim Cương)",
+    "Lõi thêm Nước mắt hoặc Găng"
+   ],
+   "note": "Ưu tiên Nước mắt và Găng để ghép 2 Bàn Tay Công Lý. Evelynn cần mở khóa."
+  },
+  {
+   "id": "draven",
+   "name": "Draven Kai'Sa Xạ Thuật Sư",
+   "tier": "S",
+   "style": "Roll cấp 7",
+   "main": "Draven",
+   "units": [
+    [
+     "Braum",
+     3,
+     0,
+     3,
+     "GP,CG,PV"
+    ],
+    [
+     "Leona",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Gragas",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Lillia",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Draven",
+     3,
+     3,
+     6,
+     "SH,IE,DB"
+    ],
+    [
+     "Kai'Sa",
+     3,
+     3,
+     0,
+     "GR,KF,LW"
+    ],
+    [
+     "Vayne",
+     2,
+     3,
+     5,
+     ""
+    ],
+    [
+     "Twisted Fate",
+     1,
+     3,
+     4,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Lillia",
+     "Gragas",
+     "Illaoi",
+     "Gnar"
+    ],
+    "6": [
+     "Lillia",
+     "Gragas",
+     "Illaoi",
+     "Braum",
+     "Draven",
+     "Kai'Sa"
+    ],
+    "7": [
+     "Lillia",
+     "Gragas",
+     "Leona",
+     "Braum",
+     "Draven",
+     "Kai'Sa",
+     "Samira"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Gragas, Lillia, Illaoi. Giữ chuỗi thắng hoặc thua."
+    ],
+    [
+     "3-5 đến 3-7",
+     "Lên cấp 7 khi có khoảng 50 vàng."
+    ],
+    [
+     "Từ cấp 7",
+     "Roll phần dư trên 50 tìm Draven, Kai'Sa, Braum 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên 8, thêm Vayne và Twisted Fate cho đủ 4 Xạ Thuật Sư."
+    ]
+   ],
+   "aug": [
+    "Illbeats Circlet hoặc Illbeats Crown (Kim Cương)",
+    "Lõi thêm Kiếm hoặc Cung",
+    "Lõi kinh tế, vì cần roll nhiều"
+   ],
+   "note": "Nhiều Kiếm thì dồn đồ cho Draven, nhiều Cung thì dồn cho Kai'Sa. Đừng lên 8 trước khi chủ lực đủ 3 sao. Vayne cần mở khóa."
+  },
+  {
+   "id": "jhin",
+   "name": "Jhin Cổ Điển",
+   "tier": "S",
+   "style": "Lên nhanh cấp 8",
+   "main": "Jhin",
+   "units": [
+    [
+     "Thresh",
+     2,
+     0,
+     3,
+     "GP,SV,CG"
+    ],
+    [
+     "Nasus",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Galio",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "K'Sante",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Smeech",
+     1,
+     1,
+     5,
+     ""
+    ],
+    [
+     "Jhin",
+     2,
+     3,
+     6,
+     "IE,LW,DB"
+    ],
+    [
+     "Vladimir",
+     2,
+     2,
+     5,
+     "MO,BB,AH"
+    ],
+    [
+     "Mel",
+     2,
+     3,
+     4,
+     ""
+    ],
+    [
+     "Lucian",
+     2,
+     3,
+     5,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Nasus",
+     "Katarina",
+     "Samira",
+     "Renata Glasc"
+    ],
+    "6": [
+     "Nasus",
+     "Katarina",
+     "Samira",
+     "Renata Glasc",
+     "Galio",
+     "Lucian"
+    ],
+    "8": [
+     "Thresh",
+     "Nasus",
+     "Galio",
+     "K'Sante",
+     "Jhin",
+     "Vladimir",
+     "Mel",
+     "Lucian"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Dùng Nasus, Samira, Renata để giữ máu và mở khóa Thresh."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-2 đến 4-5",
+     "Lên cấp 8 khi còn đủ vàng để roll."
+    ],
+    [
+     "Cấp 8",
+     "Roll tìm Jhin và Thresh 2 sao, dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Cấp 9",
+     "Thêm Smeech."
+    ]
+   ],
+   "aug": [
+    "Classical Circlet hoặc Classical Crown (Kim Cương)",
+    "Hedge Fund (Kim Cương): 22 vàng, lãi tối đa 10",
+    "Lõi kinh nghiệm hoặc vàng"
+   ],
+   "note": "Nên giữ máu tốt ở đầu trận. Nasus, Galio, Thresh, Vladimir và Smeech cần mở khóa."
+  },
+  {
+   "id": "vayne",
+   "name": "Vayne Graves Dũng Sĩ",
+   "tier": "A",
+   "style": "Lên nhanh cấp 8",
+   "main": "Vayne",
+   "units": [
+    [
+     "Zac",
+     2,
+     0,
+     3,
+     "GP,WM,CG"
+    ],
+    [
+     "Yorick",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Taric",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Olaf",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Graves",
+     2,
+     1,
+     5,
+     "HJ,SK,QS"
+    ],
+    [
+     "Pyke",
+     1,
+     1,
+     6,
+     ""
+    ],
+    [
+     "Vayne",
+     2,
+     3,
+     6,
+     "GR,LW,KF"
+    ],
+    [
+     "Gnar",
+     2,
+     3,
+     5,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Olaf",
+     "Taric",
+     "Gnar",
+     "Gragas"
+    ],
+    "6": [
+     "Olaf",
+     "Taric",
+     "Gnar",
+     "Gragas",
+     "Braum",
+     "Draven"
+    ],
+    "7": [
+     "Olaf",
+     "Taric",
+     "Gnar",
+     "Graves",
+     "Zac",
+     "Yorick",
+     "Vayne"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Cầm Cuồng Đao Guinsoo cho Gnar để giữ chuỗi thắng."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6."
+    ],
+    [
+     "Cấp 7",
+     "Giữ tướng Dũng Sĩ và Xạ Thuật Sư để mở khóa Vayne và Zac."
+    ],
+    [
+     "4-2 đến 4-5",
+     "Lên cấp 8, roll tìm Vayne, Zac, Graves 2 sao."
+    ]
+   ],
+   "aug": [
+    "Lõi cho nhiều vàng",
+    "Lõi thêm Cung",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Hợp khi đầu trận có nhiều Cung. Vayne, Zac và Pyke cần mở khóa."
+  },
+  {
+   "id": "xayah",
+   "name": "Xayah Cổ Phong",
+   "tier": "A",
+   "style": "Lên nhanh cấp 8, 9",
+   "main": "Xayah",
+   "units": [
+    [
+     "Wukong",
+     2,
+     0,
+     3,
+     "GP,SV,WM"
+    ],
+    [
+     "Leona",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "K'Sante",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Dr. Mundo",
+     1,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Lee Sin",
+     1,
+     1,
+     5,
+     "SK,EN"
+    ],
+    [
+     "Xayah",
+     2,
+     3,
+     6,
+     "SH,IE,SF"
+    ],
+    [
+     "Miss Fortune",
+     1,
+     3,
+     5,
+     "LW"
+    ],
+    [
+     "Janna",
+     1,
+     3,
+     4,
+     "MO,SH"
+    ],
+    [
+     "Alune",
+     2,
+     3,
+     3,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Sett",
+     "Elise",
+     "Lucian",
+     "Ezreal"
+    ],
+    "6": [
+     "Sett",
+     "K'Sante",
+     "Lucian",
+     "Ezreal",
+     "Kennen",
+     "Senna"
+    ],
+    "8": [
+     "Wukong",
+     "Leona",
+     "K'Sante",
+     "Dr. Mundo",
+     "Xayah",
+     "Janna",
+     "Alune",
+     "Lucian"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Sett, Lucian, Ezreal, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-2 đến 4-5",
+     "Lên cấp 8, roll tìm Xayah và Wukong 2 sao."
+    ],
+    [
+     "Cấp 8",
+     "Thêm Janna trước, Lee Sin sau."
+    ],
+    [
+     "5-5 trở đi",
+     "Lên cấp 9 cho đủ 9 tướng."
+    ]
+   ],
+   "aug": [
+    "Hedge Fund (Kim Cương): 22 vàng, lãi tối đa 10",
+    "Lõi kinh nghiệm hoặc vàng",
+    "Lõi thêm mảnh đồ"
+   ],
+   "note": "Cần nhiều vàng, chỉ nên theo khi còn nhiều máu ở vòng 4. Wukong, Alune, Lee Sin và Janna cần mở khóa."
+  },
+  {
+   "id": "ahri",
+   "name": "Ahri Biên Đạo",
+   "tier": "A",
+   "style": "Lên nhanh cấp 8",
+   "main": "Ahri",
+   "units": [
+    [
+     "Garen",
+     2,
+     0,
+     3,
+     "GP,SK"
+    ],
+    [
+     "Leona",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "K'Sante",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Illaoi",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Galio",
+     2,
+     0,
+     5,
+     ""
+    ],
+    [
+     "Ahri",
+     2,
+     3,
+     6,
+     "SH,JG,RD"
+    ],
+    [
+     "Yuumi",
+     2,
+     3,
+     5,
+     "MO,VS"
+    ],
+    [
+     "Lucian",
+     2,
+     3,
+     4,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Illaoi",
+     "Lillia",
+     "Neeko",
+     "Lucian"
+    ],
+    "6": [
+     "Illaoi",
+     "Lillia",
+     "Neeko",
+     "Lucian",
+     "Galio",
+     "K'Sante"
+    ],
+    "7": [
+     "Illaoi",
+     "Leona",
+     "Lucian",
+     "Galio",
+     "K'Sante",
+     "Garen",
+     "Ahri"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Cầm đồ phép cho Neeko, giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-2 đến 4-5",
+     "Lên cấp 8, roll tìm Ahri và Garen 2 sao."
+    ],
+    [
+     "Cấp 9",
+     "Thêm tướng Biên Đạo hoặc K/DA."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm Gậy hoặc Nước mắt",
+    "K/DA Circlet hoặc K/DA Crown (Kim Cương)",
+    "Lõi kinh tế"
+   ],
+   "note": "Hợp khi đầu trận có nhiều Gậy và Nước mắt. Galio cần mở khóa."
+  }
+ ]
+}
