@@ -4,6 +4,12 @@
  "comps": [
   {
    "id": "ashe",
+   "loi": [
+    "Big Grab Bag",
+    "Rolling For Days",
+    "Trade Sector",
+    "Team Building"
+   ],
    "name": "Ashe Dũng Sĩ",
    "tier": "S",
    "style": "Roll cấp 6",
@@ -118,6 +124,13 @@
   },
   {
    "id": "qiyana",
+   "loi": [
+    "High Rolling",
+    "Renegade Circlet",
+    "Renegade Crown",
+    "Flowing Tears",
+    "Rolling For Days"
+   ],
    "name": "Qiyana Ngoại Đạo",
    "tier": "S",
    "style": "Roll cấp 6 rồi 7",
@@ -236,6 +249,12 @@
   },
   {
    "id": "draven",
+   "loi": [
+    "Illbeats Circlet",
+    "Illbeats Crown",
+    "Carve a Path",
+    "Rolling For Days"
+   ],
    "name": "Draven Kai'Sa Xạ Thuật Sư",
    "tier": "S",
    "style": "Roll cấp 7",
@@ -350,6 +369,13 @@
   },
   {
    "id": "jhin",
+   "loi": [
+    "Classical Circlet",
+    "Classical Crown",
+    "Hedge Fund",
+    "Knowledge Download",
+    "Big Grab Bag"
+   ],
    "name": "Jhin Cổ Điển",
    "tier": "S",
    "style": "Lên nhanh cấp 8",
@@ -476,6 +502,13 @@
   },
   {
    "id": "vayne",
+   "loi": [
+    "Pentakill Crown",
+    "Rock Crown",
+    "Backup Bows",
+    "Hedge Fund",
+    "Big Grab Bag"
+   ],
    "name": "Vayne Graves Dũng Sĩ",
    "tier": "A",
    "style": "Lên nhanh cấp 8",
@@ -590,6 +623,12 @@
   },
   {
    "id": "xayah",
+   "loi": [
+    "Hedge Fund",
+    "Knowledge Download",
+    "Hitmaker Crown",
+    "Big Grab Bag"
+   ],
    "name": "Xayah Cổ Phong",
    "tier": "A",
    "style": "Lên nhanh cấp 8, 9",
@@ -716,6 +755,13 @@
   },
   {
    "id": "ahri",
+   "loi": [
+    "K/DA Circlet",
+    "K/DA Crown",
+    "Choreographer Crown",
+    "Staffsmith",
+    "Hedge Fund"
+   ],
    "name": "Ahri Biên Đạo",
    "tier": "A",
    "style": "Lên nhanh cấp 8",
