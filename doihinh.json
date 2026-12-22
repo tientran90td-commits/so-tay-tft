@@ -1,10 +1,11 @@
 {
- "n": 2026122301,
+ "n": 2026122302,
  "patch": "19.2",
  "day": "23/12/2026",
  "comps": [
   {
    "id": "ashe",
+   "m": 4.19,
    "loi": [
     "Big Grab Bag",
     "Rolling For Days",
@@ -126,6 +127,7 @@
   },
   {
    "id": "qiyana",
+   "m": 4.22,
    "loi": [
     "High Rolling",
     "Renegade Circlet",
@@ -252,6 +254,7 @@
   },
   {
    "id": "draven",
+   "m": 4.25,
    "loi": [
     "Illbeats Circlet",
     "Illbeats Crown",
@@ -373,6 +376,7 @@
   },
   {
    "id": "jhin",
+   "m": 4.2,
    "loi": [
     "Classical Circlet",
     "Classical Crown",
@@ -506,6 +510,7 @@
   },
   {
    "id": "vayne",
+   "m": 4.35,
    "loi": [
     "Pentakill Crown",
     "Rock Crown",
@@ -634,6 +639,7 @@
   },
   {
    "id": "xayah",
+   "m": 4.55,
    "loi": [
     "Hedge Fund",
     "Knowledge Download",
@@ -766,6 +772,7 @@
   },
   {
    "id": "ahri",
+   "m": 4.38,
    "loi": [
     "K/DA Circlet",
     "K/DA Crown",
@@ -894,6 +901,7 @@
   },
   {
    "id": "kayle",
+   "m": 4.22,
    "loi": [
     "Swiftstriker Crown",
     "Pentakill Crown",
@@ -1024,6 +1032,7 @@
   },
   {
    "id": "morde",
+   "m": 4.23,
    "loi": [
     "Pentakill Circlet",
     "Pentakill Crown",
@@ -1154,6 +1163,7 @@
   },
   {
    "id": "jax",
+   "m": 4.28,
    "loi": [
     "Bodyguard Training",
     "Rolling For Days",
@@ -1275,6 +1285,7 @@
   },
   {
    "id": "jinxjazz",
+   "m": 4.34,
    "loi": [
     "Jazz Circlet",
     "Jazz Crown",
@@ -1405,6 +1416,7 @@
   },
   {
    "id": "viego",
+   "m": 4.38,
    "loi": [
     "Slayer Circlet",
     "Slayer Crown",
@@ -1527,6 +1539,7 @@
   },
   {
    "id": "yone",
+   "m": 4.33,
    "loi": [
     "Slayer Circlet",
     "Slayer Crown",
@@ -1650,6 +1663,7 @@
   },
   {
    "id": "yuumi",
+   "m": 4.37,
    "loi": [
     "Flowing Tears",
     "Lifeguard on Duty",
@@ -1780,6 +1794,7 @@
   },
   {
    "id": "taliyah",
+   "m": 4.46,
    "loi": [
     "Beach Pop Circlet",
     "Beach Pop Crown",
@@ -1910,6 +1925,7 @@
   },
   {
    "id": "jinxis",
+   "m": 4.5,
    "loi": [
     "Ionic Spark Circlet",
     "Ionic Spark Crown",
@@ -2033,6 +2049,7 @@
   },
   {
    "id": "olaf",
+   "m": 4.5,
    "loi": [
     "Axe Crescendo",
     "Backup Bows",
@@ -2155,6 +2172,7 @@
   },
   {
    "id": "renekton",
+   "m": 4.5,
    "loi": [
     "Lifeguard on Duty",
     "Swiftstriker Crown",
@@ -2277,6 +2295,7 @@
   },
   {
    "id": "hyper",
+   "m": 4.6,
    "loi": [
     "Forge A Friend",
     "Missed Connections",
@@ -2399,6 +2418,7 @@
   },
   {
    "id": "aphelios",
+   "m": 4.5,
    "loi": [
     "Heartsteel Circlet",
     "Heartsteel Crown",
@@ -2529,6 +2549,7 @@
   },
   {
    "id": "aurora",
+   "m": 4.58,
    "loi": [
     "Rock Circlet",
     "Rock Crown",
@@ -2656,6 +2677,3224 @@
     "Lõi tăng chỉ số giao tranh"
    ],
    "note": "Gắn Giáp Lưới cho một tướng dùng kỹ năng ở cấp 7 để mở Alistar."
+  },
+  {
+   "id": "mordekayle",
+   "loi": [
+    "Pentakill Crown",
+    "Rock Crown",
+    "Hedge Fund",
+    "Knowledge Download",
+    "Big Grab Bag"
+   ],
+   "name": "Mordekaiser Kayle",
+   "tier": "A",
+   "style": "Lên nhanh cấp 8",
+   "kieu": "f8",
+   "main": "Mordekaiser",
+   "units": [
+    [
+     "Yorick",
+     2,
+     0,
+     3,
+     "GP,SV,WM"
+    ],
+    [
+     "Olaf",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Swain",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Mordekaiser",
+     1,
+     1,
+     5,
+     "GR,BT,EN"
+    ],
+    [
+     "Viego",
+     2,
+     1,
+     6,
+     ""
+    ],
+    [
+     "Locke",
+     2,
+     1,
+     4,
+     ""
+    ],
+    [
+     "Kayle",
+     2,
+     3,
+     6,
+     "GR,JG,VS"
+    ],
+    [
+     "Karthus",
+     2,
+     3,
+     5,
+     ""
+    ],
+    [
+     "Gnar",
+     2,
+     3,
+     4,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Olaf",
+     "Gnar",
+     "Karthus",
+     "Varus"
+    ],
+    "6": [
+     "Olaf",
+     "Gnar",
+     "Karthus",
+     "Viego",
+     "Swain",
+     "Camille"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Olaf, Gnar, Karthus, Viego, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-1 đến 4-5",
+     "Lên cấp 8, roll tìm Mordekaiser và Yorick 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Từ 5-1",
+     "Tích vàng lên cấp 9 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Gom tướng Pentakill từ sớm, Kayle giữ đồ tốt cho tới khi có Mordekaiser.",
+   "m": 4.34
+  },
+  {
+   "id": "elise",
+   "loi": [
+    "Bite Marks",
+    "Ionic Spark Crown",
+    "Ionic Spark Circlet",
+    "Rolling For Days",
+    "Trade Sector"
+   ],
+   "name": "Elise Ionic Spark",
+   "tier": "B",
+   "style": "Roll cấp 6",
+   "kieu": "r6",
+   "main": "Elise",
+   "units": [
+    [
+     "Shyvana",
+     2,
+     0,
+     3,
+     "GP,SV,WM"
+    ],
+    [
+     "Tibbers",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Swain",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Annie",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Elise",
+     3,
+     1,
+     5,
+     "JG,HJ,SF"
+    ],
+    [
+     "Gwen",
+     1,
+     1,
+     6,
+     "VS,JG,HJ"
+    ],
+    [
+     "Jinx",
+     2,
+     3,
+     6,
+     "GR,IE,DB"
+    ],
+    [
+     "Aurora",
+     2,
+     3,
+     5,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Elise",
+     "Annie",
+     "Yunara",
+     "Lux"
+    ],
+    "6": [
+     "Elise",
+     "Annie",
+     "Yunara",
+     "Lux",
+     "Tibbers",
+     "Swain"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-1",
+     "Đánh bằng Elise, Annie, Yunara, Lux. Giữ vàng lấy lãi."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6."
+    ],
+    [
+     "Từ 3-2",
+     "Giữ 50 vàng, chỉ roll phần dư để tìm Elise 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 7 rồi 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Chỉ chơi khi nhận lõi Bite Marks, biến Elise thành chủ lực.",
+   "m": 4.37
+  },
+  {
+   "id": "sett",
+   "loi": [
+    "Punch Line",
+    "Big Solo",
+    "Heartsteel Crown",
+    "Rolling For Days",
+    "Trade Sector"
+   ],
+   "name": "Sett Heartsteel",
+   "tier": "B",
+   "style": "Roll cấp 6",
+   "kieu": "r6",
+   "main": "Sett",
+   "units": [
+    [
+     "K'Sante",
+     2,
+     0,
+     3,
+     "GP,SV,EV"
+    ],
+    [
+     "Leona",
+     2,
+     0,
+     2,
+     "GP,CG,SV"
+    ],
+    [
+     "Sett",
+     3,
+     1,
+     5,
+     "IE,HJ,SF"
+    ],
+    [
+     "Yone",
+     2,
+     1,
+     6,
+     ""
+    ],
+    [
+     "Kayn",
+     2,
+     1,
+     4,
+     ""
+    ],
+    [
+     "Aphelios",
+     1,
+     3,
+     6,
+     "GR,LW,RB"
+    ],
+    [
+     "Alune",
+     2,
+     3,
+     5,
+     ""
+    ],
+    [
+     "Ezreal",
+     2,
+     3,
+     4,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Sett",
+     "Kayn",
+     "Ezreal",
+     "Lillia"
+    ],
+    "6": [
+     "Sett",
+     "Kayn",
+     "Ezreal",
+     "Lillia",
+     "Kennen",
+     "K'Sante"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-1",
+     "Đánh bằng Sett, Kayn, Ezreal. Giữ vàng lấy lãi."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6."
+    ],
+    [
+     "Từ 3-2",
+     "Giữ 50 vàng, chỉ roll phần dư để tìm Sett 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 7 rồi 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Chỉ chơi khi nhận lõi Punch Line, biến Sett thành chủ lực.",
+   "m": 4.45
+  },
+  {
+   "id": "kaisa",
+   "loi": [
+    "K/DA Crown",
+    "Backup Bows",
+    "Rolling For Days",
+    "Trade Sector",
+    "Big Grab Bag"
+   ],
+   "name": "Kai'Sa Draven Dũng Sĩ",
+   "tier": "B",
+   "style": "Roll cấp 7",
+   "kieu": "r7",
+   "main": "Kai'Sa",
+   "units": [
+    [
+     "Braum",
+     3,
+     0,
+     3,
+     "CG,GP,SV"
+    ],
+    [
+     "Yorick",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Gragas",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Olaf",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Kai'Sa",
+     3,
+     3,
+     6,
+     "GR,KF,LW"
+    ],
+    [
+     "Draven",
+     3,
+     3,
+     5,
+     "IE,SH,SF"
+    ],
+    [
+     "Gnar",
+     2,
+     3,
+     4,
+     ""
+    ],
+    [
+     "Vayne",
+     2,
+     3,
+     3,
+     ""
+    ],
+    [
+     "Twisted Fate",
+     1,
+     3,
+     0,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Olaf",
+     "Gnar",
+     "Gragas",
+     "Lillia"
+    ],
+    "6": [
+     "Olaf",
+     "Gnar",
+     "Gragas",
+     "Braum",
+     "Draven",
+     "Kai'Sa"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Olaf, Gnar, Gragas. Giữ chuỗi thắng hoặc thua."
+    ],
+    [
+     "3-5 đến 3-7",
+     "Lên cấp 7 khi có khoảng 50 vàng."
+    ],
+    [
+     "Từ cấp 7",
+     "Roll phần dư trên 50 để tìm Kai'Sa, Draven, Braum 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Chọn thay cho Draven Illbeats khi ra Kai'Sa trước và có nhiều Cung.",
+   "m": 4.5
+  },
+  {
+   "id": "ahrialune",
+   "loi": [
+    "Choreographer Circlet",
+    "Choreographer Crown",
+    "Hedge Fund",
+    "Knowledge Download",
+    "Big Grab Bag"
+   ],
+   "name": "Ahri Alune Biên Đạo",
+   "tier": "B",
+   "style": "Lên nhanh cấp 8",
+   "kieu": "f8",
+   "main": "Ahri",
+   "units": [
+    [
+     "Garen",
+     2,
+     0,
+     3,
+     "CG,GP,SK"
+    ],
+    [
+     "Leona",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "K'Sante",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Dr. Mundo",
+     1,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Viego",
+     2,
+     1,
+     5,
+     ""
+    ],
+    [
+     "Yone",
+     2,
+     1,
+     6,
+     ""
+    ],
+    [
+     "Ahri",
+     2,
+     3,
+     6,
+     "JG,SH,SF"
+    ],
+    [
+     "Alune",
+     2,
+     3,
+     5,
+     "MO,SH,JG"
+    ],
+    [
+     "Malzahar",
+     2,
+     3,
+     4,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Kayn",
+     "Sett",
+     "Lillia",
+     "Neeko"
+    ],
+    "6": [
+     "Kayn",
+     "Sett",
+     "Lillia",
+     "Neeko",
+     "Viego",
+     "K'Sante"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Sett, Kayn, Neeko, Lillia, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-1 đến 4-5",
+     "Lên cấp 8, roll tìm Ahri và Garen 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Từ 5-1",
+     "Tích vàng lên cấp 9 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Hợp khi có nhiều Nước mắt và Gậy, đã có Alune.",
+   "m": 4.46
+  },
+  {
+   "id": "malz",
+   "loi": [
+    "Cry Me A River",
+    "Flowing Tears",
+    "Rolling For Days",
+    "Trade Sector",
+    "Big Grab Bag"
+   ],
+   "name": "Malzahar Phi Thường",
+   "tier": "B",
+   "style": "Roll cấp 7",
+   "kieu": "r7",
+   "main": "Malzahar",
+   "units": [
+    [
+     "Ekko",
+     3,
+     0,
+     3,
+     "GP,SV,WM"
+    ],
+    [
+     "Braum",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Leona",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Amumu",
+     3,
+     0,
+     5,
+     "GP,SV,CG"
+    ],
+    [
+     "Malzahar",
+     3,
+     3,
+     6,
+     "RD,JG,SF"
+    ],
+    [
+     "Alune",
+     2,
+     3,
+     5,
+     "MO,SH,VS"
+    ],
+    [
+     "Neeko",
+     2,
+     3,
+     4,
+     ""
+    ],
+    [
+     "Lux",
+     2,
+     3,
+     3,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Neeko",
+     "Lux",
+     "Lillia",
+     "Gragas"
+    ],
+    "6": [
+     "Neeko",
+     "Lux",
+     "Ekko",
+     "Malzahar",
+     "Amumu",
+     "Braum"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Neeko, Lux, Ekko. Giữ chuỗi thắng hoặc thua."
+    ],
+    [
+     "3-5 đến 3-7",
+     "Lên cấp 7 khi có khoảng 50 vàng."
+    ],
+    [
+     "Từ cấp 7",
+     "Roll phần dư trên 50 để tìm Malzahar, Ekko, Amumu 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Malzahar tự giảm kháng phép nên không cần đồ giảm kháng phép. Để Amumu đứng một mình.",
+   "m": 4.54
+  },
+  {
+   "id": "baron",
+   "loi": [
+    "Baron's Lair",
+    "Rolling For Days",
+    "Trade Sector",
+    "Big Grab Bag"
+   ],
+   "name": "Malzahar Baron",
+   "tier": "B",
+   "style": "Roll cấp 7",
+   "kieu": "r7",
+   "main": "Malzahar",
+   "units": [
+    [
+     "Ekko",
+     3,
+     0,
+     3,
+     "WM,GP,CG"
+    ],
+    [
+     "Braum",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Amumu",
+     3,
+     0,
+     5,
+     "GP,SV,CG"
+    ],
+    [
+     "Baron Nashor",
+     1,
+     1,
+     5,
+     "HJ,IE,SF"
+    ],
+    [
+     "Malzahar",
+     3,
+     3,
+     6,
+     "RD,JG,SF"
+    ],
+    [
+     "Alune",
+     2,
+     3,
+     5,
+     "MO,SH,VS"
+    ],
+    [
+     "Neeko",
+     2,
+     3,
+     4,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Neeko",
+     "Lux",
+     "Lillia",
+     "Gragas"
+    ],
+    "6": [
+     "Neeko",
+     "Lux",
+     "Ekko",
+     "Malzahar",
+     "Amumu",
+     "Braum"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Neeko, Lux, Ekko. Giữ chuỗi thắng hoặc thua."
+    ],
+    [
+     "3-5 đến 3-7",
+     "Lên cấp 7 khi có khoảng 50 vàng."
+    ],
+    [
+     "Từ cấp 7",
+     "Roll phần dư trên 50 để tìm Malzahar, Ekko, Amumu 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Gom đủ 5 nhạc cụ trong cửa hàng và để Malzahar gây 60.000 sát thương. Baron chiếm 2 chỗ trong đội.",
+   "m": 4.5
+  },
+  {
+   "id": "sona",
+   "loi": [
+    "Level Up!",
+    "Upward Mobility",
+    "Hedge Fund",
+    "Knowledge Download",
+    "Big Grab Bag"
+   ],
+   "name": "Sona cấp 10",
+   "tier": "B",
+   "style": "Lên nhanh cấp 8",
+   "kieu": "f8",
+   "main": "Sona",
+   "units": [
+    [
+     "Leona",
+     2,
+     0,
+     3,
+     "WM,CG,SH2"
+    ],
+    [
+     "Garen",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Swain",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Galio",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "K'Sante",
+     2,
+     0,
+     5,
+     ""
+    ],
+    [
+     "Dr. Mundo",
+     1,
+     0,
+     0,
+     "TG"
+    ],
+    [
+     "Smeech",
+     1,
+     1,
+     5,
+     "TG"
+    ],
+    [
+     "Rakan",
+     1,
+     1,
+     6,
+     "MO,VS"
+    ],
+    [
+     "Sona",
+     1,
+     3,
+     6,
+     "AH,AH,AA"
+    ],
+    [
+     "Mel",
+     2,
+     3,
+     5,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Elise",
+     "Annie",
+     "Lucian",
+     "Neeko"
+    ],
+    "6": [
+     "Lucian",
+     "Galio",
+     "Swain",
+     "Bard",
+     "Illaoi",
+     "K'Sante"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Lucian, Galio, Swain, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-1 đến 4-5",
+     "Lên cấp 8, roll tìm Sona và Leona 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Từ 5-1",
+     "Tích vàng lên cấp 9 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Chỉ theo khi rất nhiều vàng và máu. Có đồ và tướng mạnh thì lên thẳng cấp 9, 10.",
+   "m": 4.52
+  },
+  {
+   "id": "ahrinida",
+   "loi": [
+    "Choreographer Crown",
+    "Management Track",
+    "Hedge Fund",
+    "Knowledge Download",
+    "Big Grab Bag"
+   ],
+   "name": "Ahri Nidalee",
+   "tier": "C",
+   "style": "Lên nhanh cấp 8",
+   "kieu": "f8",
+   "main": "Ahri",
+   "units": [
+    [
+     "Garen",
+     2,
+     0,
+     3,
+     "CG,GP,SK"
+    ],
+    [
+     "Dr. Mundo",
+     1,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Leona",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "K'Sante",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Rell",
+     1,
+     0,
+     5,
+     ""
+    ],
+    [
+     "Nidalee",
+     1,
+     1,
+     5,
+     "JG,SH,HJ"
+    ],
+    [
+     "Ahri",
+     2,
+     3,
+     6,
+     "JG,SH,SF"
+    ],
+    [
+     "Alune",
+     2,
+     3,
+     5,
+     "SH,MO,JG"
+    ],
+    [
+     "Twisted Fate",
+     1,
+     3,
+     4,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Neeko",
+     "Lillia",
+     "Lulu",
+     "Sett"
+    ],
+    "6": [
+     "Neeko",
+     "Lillia",
+     "Viego",
+     "Syndra",
+     "Kennen",
+     "K'Sante"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Neeko, Lillia, Viego, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-1 đến 4-5",
+     "Lên cấp 8, roll tìm Ahri và Garen 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Từ 5-1",
+     "Tích vàng lên cấp 9 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Bản cuối trận khi đã ra Nidalee, cần cấp 9.",
+   "m": 4.59
+  },
+  {
+   "id": "bard",
+   "loi": [
+    "Swiftstriker Crown",
+    "Jazz Crown",
+    "Rolling For Days",
+    "Trade Sector",
+    "Big Grab Bag"
+   ],
+   "name": "Bard Tốc Kích",
+   "tier": "C",
+   "style": "Roll cấp 7",
+   "kieu": "r7",
+   "main": "Bard",
+   "units": [
+    [
+     "Galio",
+     2,
+     0,
+     3,
+     "GP,SV,WM"
+    ],
+    [
+     "Swain",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "K'Sante",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Amumu",
+     3,
+     0,
+     5,
+     "GP,SV,CG"
+    ],
+    [
+     "Jax",
+     2,
+     1,
+     5,
+     ""
+    ],
+    [
+     "Bard",
+     3,
+     3,
+     6,
+     "JG,SH,SF"
+    ],
+    [
+     "Mel",
+     2,
+     3,
+     5,
+     "VS,MO,SH"
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Ziggs",
+     "Yunara",
+     "Jax",
+     "Elise"
+    ],
+    "6": [
+     "Ziggs",
+     "Jax",
+     "Bard",
+     "Galio",
+     "Swain",
+     "Amumu"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Ziggs, Jax, Galio. Giữ chuỗi thắng hoặc thua."
+    ],
+    [
+     "3-5 đến 3-7",
+     "Lên cấp 7 khi có khoảng 50 vàng."
+    ],
+    [
+     "Từ cấp 7",
+     "Roll phần dư trên 50 để tìm Bard, Amumu 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Hợp khi ra sớm nhiều Bard và có đồ phép.",
+   "m": 4.62
+  },
+  {
+   "id": "renata",
+   "loi": [
+    "Classical Crown",
+    "Beach Pop Crown",
+    "Rolling For Days",
+    "Trade Sector",
+    "Big Grab Bag"
+   ],
+   "name": "Renata Renekton Hát Chính",
+   "tier": "C",
+   "style": "Roll cấp 6",
+   "kieu": "r6",
+   "main": "Renata Glasc",
+   "units": [
+    [
+     "Illaoi",
+     3,
+     0,
+     3,
+     "GP,PV,SV"
+    ],
+    [
+     "Thresh",
+     2,
+     0,
+     2,
+     "GP,WM,SV"
+    ],
+    [
+     "Galio",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Taric",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Renekton",
+     3,
+     1,
+     5,
+     "HJ,AH,TR"
+    ],
+    [
+     "Renata Glasc",
+     3,
+     3,
+     6,
+     "GB,AA,MO"
+    ],
+    [
+     "Syndra",
+     2,
+     3,
+     5,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Renekton",
+     "Renata Glasc",
+     "Illaoi",
+     "Taric"
+    ],
+    "6": [
+     "Renekton",
+     "Renata Glasc",
+     "Illaoi",
+     "Taric",
+     "Galio",
+     "Syndra"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-1",
+     "Đánh bằng Renekton, Renata, Illaoi. Giữ vàng lấy lãi."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6."
+    ],
+    [
+     "Từ 3-2",
+     "Giữ 50 vàng, chỉ roll phần dư để tìm Renata Glasc, Renekton, Illaoi 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 7 rồi 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Đội toàn tướng 2 vàng, dễ có 3 sao.",
+   "m": 4.63
+  },
+  {
+   "id": "rockvayne",
+   "loi": [
+    "Rock All Nite",
+    "Rock Circlet",
+    "Rock Crown",
+    "Hedge Fund",
+    "Knowledge Download"
+   ],
+   "name": "Vayne Rock",
+   "tier": "C",
+   "style": "Lên nhanh cấp 8",
+   "kieu": "f8",
+   "main": "Vayne",
+   "units": [
+    [
+     "Yorick",
+     2,
+     0,
+     3,
+     ""
+    ],
+    [
+     "Swain",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Olaf",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Pyke",
+     1,
+     1,
+     5,
+     "EN,HJ,IE"
+    ],
+    [
+     "Locke",
+     2,
+     1,
+     6,
+     "EN,HJ,JG"
+    ],
+    [
+     "Camille",
+     2,
+     1,
+     4,
+     ""
+    ],
+    [
+     "Vayne",
+     2,
+     3,
+     6,
+     "GR,KF,LW"
+    ],
+    [
+     "Varus",
+     2,
+     3,
+     5,
+     ""
+    ],
+    [
+     "Twisted Fate",
+     1,
+     3,
+     4,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Olaf",
+     "Varus",
+     "Camille",
+     "Gnar"
+    ],
+    "6": [
+     "Olaf",
+     "Varus",
+     "Camille",
+     "Gnar",
+     "Swain",
+     "Draven"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Olaf, Varus, Camille, Swain, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-1 đến 4-5",
+     "Lên cấp 8, roll tìm Vayne và Yorick 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Từ 5-1",
+     "Tích vàng lên cấp 9 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Hợp khi có Ấn Rock hoặc nhiều tướng Rock đầu trận.",
+   "m": 4.71
+  },
+  {
+   "id": "annie",
+   "loi": [
+    "Tibbers! I Can't See the Stage",
+    "Ionic Spark Crown",
+    "Rolling For Days",
+    "Trade Sector",
+    "Big Grab Bag"
+   ],
+   "name": "Annie Ionic Spark",
+   "tier": "C",
+   "style": "Roll cấp 6",
+   "kieu": "r6",
+   "main": "Annie",
+   "units": [
+    [
+     "Tibbers",
+     3,
+     0,
+     3,
+     "GP,WM,SV"
+    ],
+    [
+     "Shyvana",
+     2,
+     0,
+     2,
+     "GP,SV,WM"
+    ],
+    [
+     "K'Sante",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Elise",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Gwen",
+     1,
+     1,
+     5,
+     "VS,MO,JG"
+    ],
+    [
+     "Annie",
+     3,
+     3,
+     6,
+     "JG,SH,SF"
+    ],
+    [
+     "Aurora",
+     2,
+     3,
+     5,
+     ""
+    ],
+    [
+     "Lux",
+     2,
+     3,
+     4,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Annie",
+     "Elise",
+     "Lux",
+     "Yunara"
+    ],
+    "6": [
+     "Annie",
+     "Elise",
+     "Lux",
+     "Yunara",
+     "Tibbers",
+     "Briar"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-1",
+     "Đánh bằng Annie, Elise, Lux, Yunara. Giữ vàng lấy lãi."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6."
+    ],
+    [
+     "Từ 3-2",
+     "Giữ 50 vàng, chỉ roll phần dư để tìm Annie, Tibbers 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 7 rồi 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Chỉ chơi khi nhận lõi Tibbers! I Can't See the Stage.",
+   "m": 4.72
+  },
+  {
+   "id": "senna",
+   "loi": [
+    "True Damage Circlet",
+    "True Damage Crown",
+    "Rolling For Days",
+    "Trade Sector",
+    "Big Grab Bag"
+   ],
+   "name": "Senna True Damage",
+   "tier": "C",
+   "style": "Roll cấp 7",
+   "kieu": "r7",
+   "main": "Senna",
+   "units": [
+    [
+     "Amumu",
+     3,
+     0,
+     3,
+     "GP,CG,SV"
+    ],
+    [
+     "Kennen",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Ekko",
+     2,
+     0,
+     5,
+     ""
+    ],
+    [
+     "Akali (True Damage)",
+     1,
+     1,
+     5,
+     "JG,HJ,EN"
+    ],
+    [
+     "Yasuo",
+     2,
+     1,
+     6,
+     "HJ,SK,BT"
+    ],
+    [
+     "Yone",
+     2,
+     1,
+     4,
+     ""
+    ],
+    [
+     "Senna",
+     3,
+     3,
+     6,
+     "SH,IE,BB"
+    ],
+    [
+     "Xayah",
+     2,
+     3,
+     5,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Kennen",
+     "Qiyana",
+     "Kayn",
+     "Lucian"
+    ],
+    "6": [
+     "Kennen",
+     "Qiyana",
+     "Senna",
+     "Ekko",
+     "Amumu",
+     "Lucian"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Kennen, Qiyana, Ekko. Giữ chuỗi thắng hoặc thua."
+    ],
+    [
+     "3-5 đến 3-7",
+     "Lên cấp 7 khi có khoảng 50 vàng."
+    ],
+    [
+     "Từ cấp 7",
+     "Roll phần dư trên 50 để tìm Senna, Amumu 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Tích bling True Damage để mở Akali.",
+   "m": 4.75
+  },
+  {
+   "id": "lucian",
+   "loi": [
+    "Dig on This",
+    "Jazz Crown",
+    "Jazz Circlet",
+    "Rolling For Days",
+    "Trade Sector"
+   ],
+   "name": "Lucian Bard Jazz",
+   "tier": "C",
+   "style": "Roll cấp 7",
+   "kieu": "r7",
+   "main": "Lucian",
+   "units": [
+    [
+     "Galio",
+     3,
+     0,
+     3,
+     "GP,SV,WM"
+    ],
+    [
+     "Swain",
+     2,
+     0,
+     2,
+     "GP,SV,IS"
+    ],
+    [
+     "Lucian",
+     3,
+     3,
+     6,
+     "IE,SH,LW"
+    ],
+    [
+     "Bard",
+     3,
+     3,
+     5,
+     "JG,SH,MO"
+    ],
+    [
+     "Ezreal",
+     2,
+     3,
+     4,
+     ""
+    ],
+    [
+     "Tristana",
+     2,
+     3,
+     3,
+     ""
+    ],
+    [
+     "Ziggs",
+     2,
+     3,
+     0,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Lucian",
+     "Ezreal",
+     "Ziggs",
+     "Elise"
+    ],
+    "6": [
+     "Lucian",
+     "Ezreal",
+     "Ziggs",
+     "Galio",
+     "Bard",
+     "Swain"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Lucian, Ezreal, Galio. Giữ chuỗi thắng hoặc thua."
+    ],
+    [
+     "3-5 đến 3-7",
+     "Lên cấp 7 khi có khoảng 50 vàng."
+    ],
+    [
+     "Từ cấp 7",
+     "Roll phần dư trên 50 để tìm Lucian, Bard, Galio 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Ra sớm nhiều Lucian và Galio thì chơi.",
+   "m": 4.76
+  },
+  {
+   "id": "yasuo",
+   "loi": [
+    "Slayer Crown",
+    "Heartsteel Crown",
+    "Hedge Fund",
+    "Knowledge Download",
+    "Big Grab Bag"
+   ],
+   "name": "Yasuo Yone Biên Đạo",
+   "tier": "C",
+   "style": "Lên nhanh cấp 8",
+   "kieu": "f8",
+   "main": "Yasuo",
+   "units": [
+    [
+     "Garen",
+     2,
+     0,
+     3,
+     "SK,GP,CG"
+    ],
+    [
+     "Leona",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "K'Sante",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Yasuo",
+     2,
+     1,
+     5,
+     "IE,HJ,EN"
+    ],
+    [
+     "Yone",
+     2,
+     1,
+     6,
+     "HJ,TR,IE"
+    ],
+    [
+     "Viego",
+     2,
+     1,
+     4,
+     ""
+    ],
+    [
+     "Kayn",
+     2,
+     1,
+     1,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Kayn",
+     "Katarina",
+     "Camille",
+     "Sett"
+    ],
+    "6": [
+     "Kayn",
+     "Katarina",
+     "Camille",
+     "Viego",
+     "Briar",
+     "K'Sante"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Kayn, Camille, Viego, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-1 đến 4-5",
+     "Lên cấp 8, roll tìm Yasuo và Garen 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Từ 5-1",
+     "Tích vàng lên cấp 9 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Bản thay thế khi không ra đủ 6 Đồ Tể.",
+   "m": 4.82
+  },
+  {
+   "id": "zeri",
+   "loi": [
+    "Swiftstriker Circlet",
+    "Swiftstriker Crown",
+    "Hedge Fund",
+    "Knowledge Download",
+    "Big Grab Bag"
+   ],
+   "name": "Zeri Tốc Kích",
+   "tier": "C",
+   "style": "Lên nhanh cấp 8",
+   "kieu": "f8",
+   "main": "Zeri",
+   "units": [
+    [
+     "Dr. Mundo",
+     1,
+     0,
+     3,
+     "GP,SV,WM"
+    ],
+    [
+     "Leona",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Galio",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Gragas",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Nunu & Willump",
+     1,
+     0,
+     5,
+     ""
+    ],
+    [
+     "Vi",
+     1,
+     1,
+     5,
+     "BT,SK,TR"
+    ],
+    [
+     "Jax",
+     2,
+     1,
+     6,
+     ""
+    ],
+    [
+     "Zeri",
+     1,
+     3,
+     6,
+     "IE,LW,SH"
+    ],
+    [
+     "Bard",
+     2,
+     3,
+     5,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Jax",
+     "Lillia",
+     "Gragas",
+     "Yunara"
+    ],
+    "6": [
+     "Jax",
+     "Lillia",
+     "Gragas",
+     "Bard",
+     "Galio",
+     "K'Sante"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Jax, Gragas, Galio, Bard, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-1 đến 4-5",
+     "Lên cấp 8, roll tìm Zeri và Dr. Mundo 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Từ 5-1",
+     "Tích vàng lên cấp 9 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Cần lên cấp 9 để tìm đủ tướng 5 vàng.",
+   "m": 4.84
+  },
+  {
+   "id": "rakan",
+   "loi": [
+    "Pentakill Crown",
+    "Upward Mobility",
+    "Hedge Fund",
+    "Knowledge Download",
+    "Big Grab Bag"
+   ],
+   "name": "Vayne Rakan cấp 10",
+   "tier": "C",
+   "style": "Lên nhanh cấp 8",
+   "kieu": "f8",
+   "main": "Vayne",
+   "units": [
+    [
+     "Zac",
+     2,
+     0,
+     3,
+     "GP,SV,WM"
+    ],
+    [
+     "Yorick",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Taric",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Olaf",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Graves",
+     2,
+     1,
+     5,
+     "HJ,SK,QS"
+    ],
+    [
+     "Pyke",
+     1,
+     1,
+     6,
+     ""
+    ],
+    [
+     "Rakan",
+     1,
+     1,
+     4,
+     ""
+    ],
+    [
+     "Vayne",
+     2,
+     3,
+     6,
+     "GR,LW,KF"
+    ],
+    [
+     "Gnar",
+     2,
+     3,
+     5,
+     ""
+    ],
+    [
+     "Twisted Fate",
+     1,
+     3,
+     4,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Olaf",
+     "Taric",
+     "Gnar",
+     "Gragas"
+    ],
+    "6": [
+     "Olaf",
+     "Taric",
+     "Gnar",
+     "Gragas",
+     "Braum",
+     "Draven"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Olaf, Taric, Gnar, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-1 đến 4-5",
+     "Lên cấp 8, roll tìm Vayne và Zac 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Từ 5-1",
+     "Tích vàng lên cấp 9 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Bản cuối trận của đội Vayne khi đã mở được Rakan.",
+   "m": 4.85
+  },
+  {
+   "id": "gravesnd",
+   "loi": [
+    "Renegade Circlet",
+    "Renegade Crown",
+    "High Rolling",
+    "Hedge Fund",
+    "Knowledge Download"
+   ],
+   "name": "Graves Ngoại Đạo",
+   "tier": "C",
+   "style": "Lên nhanh cấp 8",
+   "kieu": "f8",
+   "main": "Graves",
+   "units": [
+    [
+     "Leona",
+     2,
+     0,
+     3,
+     "GP,SV,WM"
+    ],
+    [
+     "Ekko",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Graves",
+     2,
+     1,
+     5,
+     "HJ,EN,BT"
+    ],
+    [
+     "Pyke",
+     1,
+     1,
+     6,
+     "HJ,EN,BT"
+    ],
+    [
+     "Qiyana",
+     2,
+     1,
+     4,
+     ""
+    ],
+    [
+     "Evelynn",
+     2,
+     1,
+     1,
+     ""
+    ],
+    [
+     "Aurora",
+     2,
+     3,
+     6,
+     "JG,SH,RD"
+    ],
+    [
+     "Samira",
+     2,
+     3,
+     5,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Qiyana",
+     "Samira",
+     "Kennen",
+     "Lillia"
+    ],
+    "6": [
+     "Qiyana",
+     "Samira",
+     "Kennen",
+     "Lillia",
+     "Evelynn",
+     "Ekko"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Qiyana, Samira, Kennen, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-1 đến 4-5",
+     "Lên cấp 8, roll tìm Graves và Leona 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Từ 5-1",
+     "Tích vàng lên cấp 9 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Hợp khi có Ấn Ngoại Đạo.",
+   "m": 4.96
+  },
+  {
+   "id": "xayahjazz",
+   "loi": [
+    "Hitmaker Crown",
+    "Jazz Crown",
+    "Hedge Fund",
+    "Knowledge Download",
+    "Big Grab Bag"
+   ],
+   "name": "Xayah Jazz",
+   "tier": "C",
+   "style": "Lên nhanh cấp 8",
+   "kieu": "f8",
+   "main": "Xayah",
+   "units": [
+    [
+     "Wukong",
+     2,
+     0,
+     3,
+     "GP,WM,SV"
+    ],
+    [
+     "Galio",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Illaoi",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Rell",
+     1,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Yone",
+     2,
+     1,
+     5,
+     ""
+    ],
+    [
+     "Smeech",
+     1,
+     1,
+     6,
+     ""
+    ],
+    [
+     "Xayah",
+     2,
+     3,
+     6,
+     "IE,SH,LW"
+    ],
+    [
+     "Yuumi",
+     2,
+     3,
+     5,
+     "MO,VS,SH"
+    ],
+    [
+     "Lucian",
+     2,
+     3,
+     4,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Lucian",
+     "Ezreal",
+     "Elise",
+     "Illaoi"
+    ],
+    "6": [
+     "Lucian",
+     "Ezreal",
+     "Galio",
+     "Bard",
+     "Illaoi",
+     "Braum"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Lucian, Galio, Illaoi, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-1 đến 4-5",
+     "Lên cấp 8, roll tìm Xayah và Wukong 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Từ 5-1",
+     "Tích vàng lên cấp 9 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Chơi khi ra Xayah sớm mà không có đủ tướng Cổ Phong.",
+   "m": 4.97
+  },
+  {
+   "id": "gravesbp",
+   "loi": [
+    "Beach Pop Circlet",
+    "Beach Pop Crown",
+    "Unearthed Treasure",
+    "Hedge Fund",
+    "Knowledge Download"
+   ],
+   "name": "Graves Beach Pop",
+   "tier": "C",
+   "style": "Lên nhanh cấp 8",
+   "kieu": "f8",
+   "main": "Graves",
+   "units": [
+    [
+     "Zac",
+     2,
+     0,
+     3,
+     "GP,SV,WM"
+    ],
+    [
+     "Renekton",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Taric",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Swain",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Graves",
+     2,
+     1,
+     5,
+     "SK,HJ,BT"
+    ],
+    [
+     "Taliyah",
+     1,
+     3,
+     6,
+     "JG,RD,SH"
+    ],
+    [
+     "Syndra",
+     2,
+     3,
+     5,
+     ""
+    ],
+    [
+     "Ashe",
+     2,
+     3,
+     4,
+     ""
+    ],
+    [
+     "Zoe",
+     2,
+     3,
+     3,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Taric",
+     "Zoe",
+     "Renekton",
+     "Illaoi"
+    ],
+    "6": [
+     "Taric",
+     "Zoe",
+     "Renekton",
+     "Illaoi",
+     "Syndra",
+     "Ashe"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Taric, Zoe, Renekton, Syndra, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-1 đến 4-5",
+     "Lên cấp 8, roll tìm Graves và Zac 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Từ 5-1",
+     "Tích vàng lên cấp 9 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Chỉ nên theo khi có Ấn Beach Pop để đủ 7.",
+   "m": 5
+  },
+  {
+   "id": "neeko",
+   "loi": [
+    "K/DA Circlet",
+    "K/DA Crown",
+    "Running Wild",
+    "Rolling For Days",
+    "Trade Sector"
+   ],
+   "name": "Neeko K/DA",
+   "tier": "C",
+   "style": "Roll cấp 6",
+   "kieu": "r6",
+   "main": "Neeko",
+   "units": [
+    [
+     "Gragas",
+     3,
+     0,
+     3,
+     "GP,WM,SV"
+    ],
+    [
+     "Lillia",
+     3,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Ekko",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Leona",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Evelynn",
+     2,
+     1,
+     5,
+     "JG,RD,SF"
+    ],
+    [
+     "Neeko",
+     3,
+     3,
+     6,
+     "JG,SH,SF"
+    ],
+    [
+     "Seraphine",
+     2,
+     3,
+     5,
+     "MO,SH,VS"
+    ],
+    [
+     "Kai'Sa",
+     2,
+     3,
+     4,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Neeko",
+     "Lillia",
+     "Gragas",
+     "Lux"
+    ],
+    "6": [
+     "Neeko",
+     "Lillia",
+     "Gragas",
+     "Seraphine",
+     "Evelynn",
+     "Ekko"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-1",
+     "Đánh bằng Neeko, Lillia, Gragas. Giữ vàng lấy lãi."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6."
+    ],
+    [
+     "Từ 3-2",
+     "Giữ 50 vàng, chỉ roll phần dư để tìm Neeko, Gragas, Lillia 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 7 rồi 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Đổi cửa hàng 4 lần trước vòng đi chợ 2-4 để có Seraphine.",
+   "m": 5.01
+  },
+  {
+   "id": "karthus",
+   "loi": [
+    "Gathering Storm",
+    "Pentakill Crown",
+    "Rolling For Days",
+    "Trade Sector",
+    "Big Grab Bag"
+   ],
+   "name": "Karthus Dũng Sĩ",
+   "tier": "C",
+   "style": "Roll cấp 6",
+   "kieu": "r6",
+   "main": "Karthus",
+   "units": [
+    [
+     "Annie",
+     3,
+     0,
+     3,
+     "GP,WM,SV"
+    ],
+    [
+     "Yorick",
+     2,
+     0,
+     2,
+     "GP,WM,SV"
+    ],
+    [
+     "Zac",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Taric",
+     3,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Braum",
+     2,
+     0,
+     5,
+     ""
+    ],
+    [
+     "Olaf",
+     2,
+     0,
+     0,
+     ""
+    ],
+    [
+     "Karthus",
+     3,
+     3,
+     6,
+     "JG,SH,RD"
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Olaf",
+     "Taric",
+     "Karthus",
+     "Annie"
+    ],
+    "6": [
+     "Olaf",
+     "Taric",
+     "Karthus",
+     "Annie",
+     "Braum",
+     "Gragas"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-1",
+     "Đánh bằng Olaf, Taric, Karthus, Annie. Giữ vàng lấy lãi."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6."
+    ],
+    [
+     "Từ 3-2",
+     "Giữ 50 vàng, chỉ roll phần dư để tìm Karthus, Annie, Taric 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 7 rồi 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Chơi khi ra nhiều Karthus và đồ phép.",
+   "m": 5.06
+  },
+  {
+   "id": "ezreal",
+   "loi": [
+    "Heartsteel Crown",
+    "Jazz Crown",
+    "Rolling For Days",
+    "Trade Sector",
+    "Big Grab Bag"
+   ],
+   "name": "Ezreal Encore",
+   "tier": "C",
+   "style": "Roll cấp 6",
+   "kieu": "r6",
+   "main": "Ezreal",
+   "units": [
+    [
+     "Nasus",
+     3,
+     0,
+     3,
+     "GP,CG,WM"
+    ],
+    [
+     "K'Sante",
+     2,
+     0,
+     2,
+     "GP,WM,CG"
+    ],
+    [
+     "Galio",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Sett",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Ezreal",
+     3,
+     3,
+     6,
+     "IE,BB,SF"
+    ],
+    [
+     "Lucian",
+     3,
+     3,
+     5,
+     "SH,LW,RB"
+    ],
+    [
+     "Yuumi",
+     2,
+     3,
+     4,
+     ""
+    ],
+    [
+     "Jhin",
+     2,
+     3,
+     3,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Ezreal",
+     "Lucian",
+     "Sett",
+     "Varus"
+    ],
+    "6": [
+     "Ezreal",
+     "Lucian",
+     "Sett",
+     "Varus",
+     "Nasus",
+     "Galio"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-1",
+     "Đánh bằng Ezreal, Lucian, Sett. Giữ vàng lấy lãi."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6."
+    ],
+    [
+     "Từ 3-2",
+     "Giữ 50 vàng, chỉ roll phần dư để tìm Ezreal, Lucian, Nasus 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 7 rồi 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Chỉ theo khi ra rất nhiều Ezreal và Lucian.",
+   "m": 5.1
+  },
+  {
+   "id": "yunara",
+   "loi": [
+    "Forge A Friend",
+    "Ionic Spark Crown",
+    "Rolling For Days",
+    "Trade Sector",
+    "Big Grab Bag"
+   ],
+   "name": "Yunara Ionic Spark",
+   "tier": "C",
+   "style": "Roll cấp 5",
+   "kieu": "r5",
+   "main": "Yunara",
+   "units": [
+    [
+     "Annie",
+     2,
+     0,
+     3,
+     "CG,GP,WM"
+    ],
+    [
+     "Elise",
+     3,
+     0,
+     2,
+     "CG,GP,SV"
+    ],
+    [
+     "Shyvana",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Tibbers",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Jax",
+     2,
+     1,
+     5,
+     ""
+    ],
+    [
+     "Gwen",
+     1,
+     1,
+     6,
+     ""
+    ],
+    [
+     "Yunara",
+     3,
+     3,
+     6,
+     "GR,KF,LW"
+    ],
+    [
+     "Aurora",
+     2,
+     3,
+     5,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Yunara",
+     "Elise",
+     "Annie",
+     "Ziggs"
+    ],
+    "6": [
+     "Yunara",
+     "Elise",
+     "Annie",
+     "Ziggs",
+     "Lux",
+     "Briar"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 2-7",
+     "Đánh bằng Yunara, Elise, Annie, Ziggs. Mua mọi bản sao, giữ vàng."
+    ],
+    [
+     "3-1",
+     "Ở cấp 5, giữ 50 vàng, roll phần dư để tìm Yunara, Elise 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 6 rồi 7, 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Roll sớm ở cấp 5. Có 3 sao rồi thì đổi dần sang Jinx.",
+   "m": 5.2
+  },
+  {
+   "id": "kata",
+   "loi": [
+    "Missed Connections",
+    "Forge A Friend",
+    "Slayer Crown",
+    "Rolling For Days",
+    "Trade Sector"
+   ],
+   "name": "Kayn Katarina Đồ Tể",
+   "tier": "C",
+   "style": "Roll cấp 5",
+   "kieu": "r5",
+   "main": "Katarina",
+   "units": [
+    [
+     "Sett",
+     3,
+     0,
+     3,
+     "WM,SC,EV"
+    ],
+    [
+     "Nasus",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "K'Sante",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Elise",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Kayn",
+     3,
+     1,
+     5,
+     "IE,SK,HJ"
+    ],
+    [
+     "Katarina",
+     3,
+     1,
+     6,
+     "JG,HJ,EN"
+    ],
+    [
+     "Briar",
+     2,
+     1,
+     4,
+     ""
+    ],
+    [
+     "Camille",
+     2,
+     1,
+     1,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Kayn",
+     "Katarina",
+     "Sett",
+     "Elise"
+    ],
+    "6": [
+     "Kayn",
+     "Katarina",
+     "Sett",
+     "Elise",
+     "Camille",
+     "Nasus"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 2-7",
+     "Đánh bằng Kayn, Katarina, Sett. Mua mọi bản sao, giữ vàng."
+    ],
+    [
+     "3-1",
+     "Ở cấp 5, giữ 50 vàng, roll phần dư để tìm Kayn, Katarina, Sett 3 sao."
+    ],
+    [
+     "Đủ 3 sao",
+     "Lên cấp 6 rồi 7, 8 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Đội tướng 1 vàng, mạnh đầu trận, yếu dần về cuối.",
+   "m": 5.3
+  },
+  {
+   "id": "mel",
+   "loi": [
+    "Arcanist Circlet",
+    "Arcanist Crown",
+    "Hedge Fund",
+    "Knowledge Download",
+    "Big Grab Bag"
+   ],
+   "name": "Mel Vladimir Pháp Sư",
+   "tier": "C",
+   "style": "Lên nhanh cấp 8",
+   "kieu": "f8",
+   "main": "Mel",
+   "units": [
+    [
+     "Rell",
+     1,
+     0,
+     3,
+     "GP,WM,SV"
+    ],
+    [
+     "Swain",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Galio",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Annie",
+     2,
+     0,
+     1,
+     ""
+    ],
+    [
+     "Mel",
+     2,
+     3,
+     6,
+     "JG,SH,VS"
+    ],
+    [
+     "Karthus",
+     2,
+     3,
+     5,
+     ""
+    ],
+    [
+     "Zoe",
+     2,
+     3,
+     4,
+     ""
+    ],
+    [
+     "Vladimir",
+     1,
+     3,
+     3,
+     "JG,SH,BB"
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Zoe",
+     "Ziggs",
+     "Annie",
+     "Elise"
+    ],
+    "6": [
+     "Zoe",
+     "Ziggs",
+     "Annie",
+     "Karthus",
+     "Swain",
+     "Galio"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Zoe, Ziggs, Annie, Karthus, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-1 đến 4-5",
+     "Lên cấp 8, roll tìm Mel và Rell 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Từ 5-1",
+     "Tích vàng lên cấp 9 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Yếu ở bản này, chỉ chơi khi có Ấn Pháp Sư.",
+   "m": 5.6
+  },
+  {
+   "id": "akali",
+   "loi": [
+    "K/DA Circlet",
+    "K/DA Crown",
+    "K/DA Prismatic Tour",
+    "Hedge Fund",
+    "Knowledge Download"
+   ],
+   "name": "Akali K/DA",
+   "tier": "C",
+   "style": "Lên nhanh cấp 8",
+   "kieu": "f8",
+   "main": "Akali (K/DA)",
+   "units": [
+    [
+     "Leona",
+     2,
+     0,
+     3,
+     "GP,WM,SV"
+    ],
+    [
+     "Gragas",
+     2,
+     0,
+     2,
+     ""
+    ],
+    [
+     "Lillia",
+     2,
+     0,
+     4,
+     ""
+    ],
+    [
+     "Akali (K/DA)",
+     1,
+     1,
+     5,
+     "EN,HJ,IE"
+    ],
+    [
+     "Evelynn",
+     2,
+     1,
+     6,
+     ""
+    ],
+    [
+     "Kai'Sa",
+     2,
+     3,
+     6,
+     "GR,IE,KF"
+    ],
+    [
+     "Neeko",
+     2,
+     3,
+     5,
+     ""
+    ]
+   ],
+   "lv": {
+    "4": [
+     "Neeko",
+     "Lillia",
+     "Gragas",
+     "Kennen"
+    ],
+    "6": [
+     "Neeko",
+     "Lillia",
+     "Gragas",
+     "Kennen",
+     "Evelynn",
+     "Kai'Sa"
+    ]
+   },
+   "plan": [
+    [
+     "2-1 đến 3-2",
+     "Đánh bằng Neeko, Lillia, Gragas, ưu tiên giữ máu."
+    ],
+    [
+     "3-2",
+     "Lên cấp 6, giữ 50 vàng."
+    ],
+    [
+     "4-1 đến 4-5",
+     "Lên cấp 8, roll tìm Akali (K/DA) và Leona 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+    ],
+    [
+     "Từ 5-1",
+     "Tích vàng lên cấp 9 cho đủ đội hình."
+    ]
+   ],
+   "aug": [
+    "Lõi thêm mảnh đồ",
+    "Lõi kinh tế",
+    "Lõi tăng chỉ số giao tranh"
+   ],
+   "note": "Yếu ở bản này, chỉ chơi khi có Ấn K/DA hoặc nhiệm vụ K/DA.",
+   "m": 5.7
   }
  ]
 }
