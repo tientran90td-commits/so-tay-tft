@@ -13,6 +13,7 @@
    "name": "Ashe Dũng Sĩ",
    "tier": "S",
    "style": "Roll cấp 6",
+   "kieu": "r6",
    "main": "Ashe",
    "units": [
     [
@@ -120,7 +121,7 @@
     "Lõi giảm giá hoặc thêm lượt roll",
     "Lõi tăng chỉ số giao tranh"
    ],
-   "note": "Chơi khi có sớm nhiều Annie và Taric, có Găng và Kiếm. Ashe, Lulu, Syndra và Zac cần mở khóa."
+   "note": "Chơi khi có sớm nhiều Annie và Taric, có Găng và Kiếm. Ashe, Lulu và Zac cần mở khóa."
   },
   {
    "id": "qiyana",
@@ -134,6 +135,7 @@
    "name": "Qiyana Ngoại Đạo",
    "tier": "S",
    "style": "Roll cấp 6 rồi 7",
+   "kieu": "r6",
    "main": "Qiyana",
    "units": [
     [
@@ -258,6 +260,7 @@
    "name": "Draven Kai'Sa Xạ Thuật Sư",
    "tier": "S",
    "style": "Roll cấp 7",
+   "kieu": "r7",
    "main": "Draven",
    "units": [
     [
@@ -498,7 +501,7 @@
     "Hedge Fund (Kim Cương): 22 vàng, lãi tối đa 10",
     "Lõi kinh nghiệm hoặc vàng"
    ],
-   "note": "Nên giữ máu tốt ở đầu trận. Nasus, Galio, Thresh, Vladimir và Smeech cần mở khóa."
+   "note": "Nên giữ máu tốt ở đầu trận. Thresh, Vladimir và Smeech cần mở khóa."
   },
   {
    "id": "vayne",
@@ -872,7 +875,7 @@
     "K/DA Circlet hoặc K/DA Crown (Kim Cương)",
     "Lõi kinh tế"
    ],
-   "note": "Hợp khi đầu trận có nhiều Gậy và Nước mắt. Galio cần mở khóa."
+   "note": "Hợp khi đầu trận có nhiều Gậy và Nước mắt."
   }
  ]
 }
