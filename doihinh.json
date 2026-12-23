@@ -1,5 +1,5 @@
 {
- "n": 2026122304,
+ "n": 2026122305,
  "patch": "19.2",
  "day": "23/12/2026",
  "comps": [
@@ -1863,7 +1863,7 @@
     ],
     [
      "4-1 đến 4-5",
-     "Lên cấp 8, roll tìm Mordekaiser và Yorick 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+     "Đủ 9 sao Pentakill là mua Mordekaiser ngay ở cấp 7. Sau đó lên cấp 8, roll tìm bản sao Mordekaiser và Yorick 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
     ],
     [
      "Từ 5-1",
@@ -4677,7 +4677,7 @@
     ],
     [
      "4-1 đến 4-5",
-     "Lên cấp 8, roll tìm Mordekaiser và Yorick 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
+     "Đủ 9 sao Pentakill là mua Mordekaiser ngay ở cấp 7. Sau đó lên cấp 8, roll tìm bản sao Mordekaiser và Yorick 2 sao. Dừng khi còn khoảng 10 đến 20 vàng."
     ],
     [
      "Từ 5-1",
@@ -6153,7 +6153,7 @@
     "8": [
      [
       "Rakan",
-      "Thắng 4 trận liên tiếp.",
+      "Thắng 4 trận liên tiếp hoặc thua 3 trận liên tiếp.",
       9
      ]
     ],
@@ -8194,7 +8194,7 @@
     "8": [
      [
       "Rakan",
-      "Thắng 4 trận liên tiếp.",
+      "Thắng 4 trận liên tiếp hoặc thua 3 trận liên tiếp.",
       9
      ]
     ]
